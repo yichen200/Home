@@ -1,0 +1,244 @@
+---
+---
+
+/*
+ *    Minimal Mistakes Jekyll Theme
+ *
+ *  - Michael Rose
+ *  - mademistakes.com
+ *  - https://twitter.com/mmistakes
+ *
+*/
+
+@import "vendor/breakpoint/breakpoint"; // media query mixins
+@import "variables";
+@import "mixins";
+@import "vendor/susy/susy";
+
+@import "reset";
+@import "base";
+
+@import "utilities";
+@import "animations";
+@import "tables";
+@import "buttons";
+@import "notices";
+@import "masthead";
+@import "navigation";
+@import "footer";
+@import "syntax";
+
+@import "forms";
+
+@import "page";
+@import "archive";
+@import "sidebar";
+
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";
+@import "vendor/magnific-popup/magnific-popup";
+@import "print";
+
+.paper-box {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-bottom: 1px #efefef solid;
+    padding: 2em 0;
+    font-family: Arial, sans-serif;
+
+    .paper-box-image {
+        justify-content: center;
+        display: flex;
+        width: 100%;
+        height: auto;
+        order: 2;
+
+        img {
+            max-width: 400px;
+            max-height: 100%;
+            width: 100%;
+            height: auto;
+            box-shadow: 3px 3px 6px #888;
+            object-fit: cover;
+        }
+    }
+
+    .paper-box-text {
+        max-width: 100%;
+        order: 1;
+        font-family: Arial, sans-serif;
+    }
+
+    @include breakpoint($medium) {
+        .paper-box-image {
+            justify-content: left;
+            min-width: 200px;
+            max-width: 40%;
+            height: auto;
+            order: 1;
+        }
+
+        .paper-box-text {
+            justify-content: left;
+            padding-left: 2em;
+            max-width: 60%;
+            order: 2;
+            font-family: Arial, sans-serif;
+        }
+    }
+}
+
+
+
+
+$scroll_offset : 2em;
+h1:before, .anchor:before { 
+    content: ''; 
+    display: block; 
+    position: relative; 
+    width: 0; 
+    height: $scroll_offset; 
+    margin-top: -$scroll_offset;
+}
+
+.badge {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    position: absolute;
+    margin-top: calc(.5em - 30px);
+    margin-left: -.5em;
+    color: white;
+    background-color: #165740;
+    font-size: .8em;
+}
+
+
+/* publication*/
+.paper-list{
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    width: 100%;
+}
+.paper-item{
+    border-top: #33333321 solid 1px;
+    padding-top: 10px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+}
+.date {
+    width: 15%;
+    padding-left: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+.pap{
+    width: 100%;
+}
+.paper-item p{
+    font-weight: bold;
+    font-size: small;
+    font-family: Arial, sans-serif;
+}
+.paper-item a{
+    color: #35705D;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+.paper-item a::before {
+    content: none; /* Removed missing PDF1.svg asset. */
+}
+.paper-item a:hover{
+    color: #29588a;
+    text-decoration: underline;
+}
+
+/*demo*/
+/* 父容器样式 */
+.gif-container {
+    display: flex;
+    justify-content: center; /* 居中所有内容 */
+    gap: 20px; /* 图片间距 */
+    flex-wrap: wrap; /* 支持多行换行 */
+    padding: 20px 0;
+}
+
+/* 子容器样式 */
+.gif-item {
+    display: flex;
+    flex-direction: column; /* 垂直排列：标签 -> 图片 -> 描述 */
+    align-items: center; /* 垂直居中 */
+    text-align: center; /* 文本居中 */
+    max-width: 300px; /* 容器最大宽度，与图片对齐 */
+    word-wrap: break-word; /* 确保文字自动换行 */
+}
+
+/* 图片样式 */
+.gif-item img {
+    width: 100%; /* 图片宽度填充容器 */
+    max-width: 300px; /* 图片最大宽度 */
+    height: auto; /* 高度按比例调整 */
+    border-radius: 8px; /* 圆角效果 */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2); /* 阴影效果 */
+}
+
+/* 标签样式 */
+.label {
+    font-weight: bold; /* 加粗标签文字 */
+    font-size: 14px; /* 标签字体大小 */
+    margin-bottom: 10px; /* 标签与图片间距 */
+    color: #333;
+}
+
+/* 描述文字样式 */
+.description {
+    margin-top: 15px; /* 图片与文字间距 */
+    font-family: Arial, sans-serif; /* 描述字体 */
+    font-size: 10px; /* 描述文字大小 */
+    color: #333;
+    max-width: 100%; /* 描述最大宽度与图片对齐 */
+    overflow-wrap: break-word; /* 确保长文字不会溢出 */
+}
+
+/* Intern Part */
+.intern-body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+.intern-left-align {
+    text-align: left;
+    color: #35705D;
+    text-decoration: underline;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.intern-right-align {
+    float: right;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.intern-clearfix {
+    clear: both;
+}
+
+.intern-list {
+    margin-left: 20px;
+}
+
+/* Legacy publication rows: fallback for older homepage markup. */
+@media (max-width: 900px) {
+  .paper-list .paper-item { flex-direction: column; gap: 8px; }
+  .paper-list .date, .paper-list .pap { width: 100%; min-width: 0; padding-left: 0; overflow-wrap: break-word; }
+  .paper-list .date h5 { margin: 0; }
+  .paper-list .date:empty { display: none; }
+}

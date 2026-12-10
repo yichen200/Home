@@ -1,0 +1,24 @@
+/* Scoped research project styles; independent of legacy paper-item/paper-box. */
+.research-projects { font-family: Arial, sans-serif; width: 100%; min-width: 0; }
+.research-projects *, .research-projects *::before, .research-projects *::after { box-sizing: border-box; }
+.research-projects .research-heading { font-size: 28px; font-weight: bold; color: #654f4f; margin: 1em 0 .65em; }
+.research-projects .research-subheading { font-size: 24px; margin: 1.2em 0 .55em; }
+.research-projects .research-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 15px; align-items: start; padding: 18px 0; border-bottom: 1px solid #efefef; min-width: 0; }
+.research-projects .research-figure, .research-projects .research-text, .research-projects .research-media { min-width: 0; max-width: 100%; }
+.research-projects .research-period, .research-projects .research-demo-label { display: inline-block; font-size: 12px; font-weight: 600; line-height: 1.4; background: #165740; color: #fff; padding: 5px 10px; border-radius: 4px; margin: 0 0 8px; }
+.research-projects .research-media img { display: block; width: 100%; max-width: 100%; height: auto; object-fit: contain; border-radius: 6px; margin: 0; }
+.research-projects [hidden] { display: none !important; }
+.research-projects .research-media-fallback { font-size: 13px; padding: 8px; border: 1px solid #ddd; border-radius: 5px; overflow-wrap: anywhere; }
+.research-projects .research-title { font-size: 17px; line-height: 1.45; color: #35705D; font-weight: 600; margin: 0 0 8px; overflow-wrap: anywhere; }
+.research-projects a { color: #35705D; }
+.research-projects .research-title a { text-decoration: none; }
+.research-projects .research-title a:hover { text-decoration: underline; }
+.research-projects a::before { content: none !important; }
+.research-projects .research-role { font-size: 14px; line-height: 1.5; margin: 0 0 8px; }
+.research-projects .research-text ul { margin: 0; padding-left: 1.15em; }
+.research-projects .research-text li { font-size: 14px; line-height: 1.55; margin: 0 0 6px; overflow-wrap: anywhere; }
+.research-projects .research-demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 16px; padding: 10px 0 18px; }
+.research-projects .research-demo { display: block; width: auto; min-width: 0; margin: 0; text-align: center; }
+.research-projects .research-demo .research-media img { width: auto; max-width: 100%; height: auto; margin: 0 auto; }
+.research-projects .research-demo p { font-size: 13px; line-height: 1.45; margin: 8px 0 0; overflow-wrap: anywhere; }
+@media (min-width: 768px) { .research-projects .research-card { grid-template-columns: minmax(0, 36%) minmax(0, 1fr); gap: 22px; } }

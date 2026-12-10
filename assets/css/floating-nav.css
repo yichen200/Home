@@ -18,7 +18,7 @@
   padding: 9px 13px;
   border-radius: 999px;
   background: transparent;
-  color: #615e55;
+  color: #454d49;
   white-space: nowrap;
   line-height: 1.4;
   text-decoration: none;
@@ -37,8 +37,8 @@
   width: 0;
   height: 0;
   border-radius: 999px;
-  background: #fffdf7;
-  box-shadow: 0 1px 4px rgb(62 52 28 / 12%), inset 0 0 0 1px rgb(120 106 76 / 10%);
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(40, 53, 48, .08), inset 0 0 0 1px #dfe5e1;
   opacity: 0;
   pointer-events: none;
   transform-origin: center;
@@ -46,7 +46,7 @@
 }
 #site-nav.floating-nav .floating-nav-highlight.is-visible { opacity: 1; }
 #site-nav.floating-nav .magnetic-menu-button { z-index: 2; }
-#site-nav.floating-nav .hidden-links { z-index: 3; max-width: 100%; background: #fffdf7; }
+#site-nav.floating-nav .hidden-links { z-index: 3; max-width: 100%; background: #ffffff; }
 #site-nav.floating-nav .hidden-links li,
 #site-nav.floating-nav .hidden-links a { background: transparent; }
 #site-nav.floating-nav .hidden-links a:hover,
@@ -60,3 +60,6 @@
 @media (prefers-reduced-motion: reduce) {
   #site-nav.floating-nav .floating-nav-highlight { transition: none; }
 }
+
+/* Match the author card palette without changing navigation geometry. */
+.masthead #site-nav.floating-nav { background-color: #f4f6f5; }

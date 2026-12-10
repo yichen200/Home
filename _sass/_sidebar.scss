@@ -268,3 +268,186 @@
     display: none;
   }
 }
+/* Author profile only — no changes to navigation or page content. */
+#main .sidebar .profile_box {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+  padding: 16px 12px 18px;
+  background: #f4f6f5;
+  border: 1px solid #dfe5e1;
+  border-radius: 10px;
+  color: #454d49;
+  font-family: "Avenir Next", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+}
+#main .sidebar .profile_box > .author__avatar {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+#main .sidebar .profile_box > .author__avatar img {
+  display: block;
+  width: 100%;
+  max-width: 175px;
+  min-width: 0;
+  height: auto;
+  margin: 0 auto;
+  padding: 4px;
+  box-sizing: border-box;
+  border: 1px solid #dfe5e1;
+  border-radius: 50%;
+  background: #fff;
+}
+#main .sidebar .profile_box .author__content {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  line-height: 1.45;
+  font-family: inherit !important;
+}
+#main .sidebar .profile_box .author__name {
+  margin: 12px 0 5px;
+  color: #283530 !important;
+  font-family: inherit !important;
+  font-size: 1.4em;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+#main .sidebar .profile_box .author__bio {
+  margin: 0 0 14px;
+  color: #68736e !important;
+  font-family: inherit !important;
+  font-size: .95em;
+  line-height: 1.55;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+#main .sidebar .profile_box .author__urls-wrapper {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  font-family: inherit !important;
+  cursor: default;
+  z-index: auto;
+}
+/* The legacy resize handler sets display:none inline on narrow screens.
+   Keep the labeled list accessible on all screen sizes instead. */
+#main .sidebar .profile_box .author__urls {
+  display: block !important;
+  position: static;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 10px 0 0;
+  list-style: none;
+  border: 0;
+  border-top: 1px solid #dfe5e1;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  z-index: auto;
+  font-family: inherit !important;
+}
+#main .sidebar .profile_box .author__urls::before,
+#main .sidebar .profile_box .author__urls::after {
+  display: none;
+  content: none;
+}
+#main .sidebar .profile_box .author__urls li {
+  margin: 0;
+  padding: 0;
+  color: #454d49;
+  font-family: inherit;
+  font-size: .95em;
+  line-height: 1.55;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+#main .sidebar .profile_box .author__urls li > div {
+  margin-bottom: 12px !important;
+  line-height: 1.6;
+}
+#main .sidebar .profile_box .author__urls a {
+  display: block;
+  margin: 0;
+  padding: 5px 0;
+  color: #35705d;
+  font-size: 1em;
+  text-decoration: none;
+  overflow-wrap: break-word;
+}
+#main .sidebar .profile_box .author__urls a:hover {
+  color: #165740;
+  text-decoration: underline;
+}
+#main .sidebar .profile_box .author__urls a:focus-visible {
+  outline: 2px solid #35705d;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+/* Keep the original icon font and brand colours. */
+#main .sidebar .profile_box .author__urls i {
+  width: 1.25em;
+  margin-right: .3em;
+  text-align: center;
+}
+#main .sidebar .profile_box .author__urls_sm {
+  display: none !important;
+}
+@media (max-width: 1199px) {
+  #main .sidebar .profile_box {
+    max-width: 440px;
+    margin: 0 auto;
+    padding: 16px 18px;
+  }
+  #main .sidebar .profile_box > .author__avatar img {
+    max-width: 140px;
+  }
+  #main .sidebar .profile_box .author__urls a {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 10px 0;
+  }
+}
+
+/* Keep the profile visible below the sticky masthead on desktop.
+   The original theme's desktop breakpoint is $large (925px). */
+@include breakpoint($large) {
+  #main > .sidebar.sticky {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 80px;
+    -webkit-transform: none;
+    transform: none;
+  }
+  #main > .sidebar.sticky .profile_box {
+    max-height: calc(100vh - 96px);
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+    overscroll-behavior-y: auto;
+  }
+  #main > .sidebar.sticky .profile_box > * {
+    flex-shrink: 0;
+  }
+}
+/* On phones and narrow tablets the profile stays in normal page flow. */
+@media (max-width: 924px) {
+  #main > .sidebar.sticky {
+    position: static;
+    top: auto;
+    -webkit-transform: none;
+    transform: none;
+  }
+  #main > .sidebar.sticky .profile_box {
+    max-height: none;
+    overflow: visible;
+  }
+}

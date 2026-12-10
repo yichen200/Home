@@ -130,3 +130,88 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
     if (typeof ResizeObserver !== 'undefined') new ResizeObserver(measure).observe(nav);
   });
 </script>
+
+<!-- ACADEMIC-SIDEBAR-WIDE-V5 -->
+<style id="academic-sidebar-wide-v5">
+/* Wider academic profile column — preserve existing nav and profile content. */
+#main {
+  --academic-sidebar-width: clamp(260px, 24%, 360px);
+  --academic-column-gap: clamp(32px, 3.4vw, 60px);
+}
+@media (min-width: 1200px) {
+  /* Fallback for browsers without :has(). The original page uses floats. */
+  body #main > .sidebar.sticky {
+    box-sizing: border-box;
+    float: left;
+    width: var(--academic-sidebar-width) !important;
+    max-width: none;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body #main > .sidebar.sticky + article.page {
+    box-sizing: border-box;
+    float: right;
+    width: calc(100% - var(--academic-sidebar-width) - var(--academic-column-gap)) !important;
+    max-width: none;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  @supports selector(:has(*)) {
+    body #main:has(> .sidebar.sticky + article.page) {
+      display: grid;
+      grid-template-columns: var(--academic-sidebar-width) minmax(0, 1fr);
+      column-gap: var(--academic-column-gap);
+      align-items: start;
+    }
+    body #main:has(> .sidebar.sticky + article.page)::before,
+    body #main:has(> .sidebar.sticky + article.page)::after {
+      display: none;
+      content: none;
+    }
+    body #main:has(> .sidebar.sticky + article.page) > .sidebar.sticky,
+    body #main:has(> .sidebar.sticky + article.page) > article.page {
+      float: none;
+      width: 100% !important;
+      min-width: 0;
+    }
+  }
+  body #main > .sidebar.sticky .profile_box {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 22px clamp(18px, 1.55vw, 28px) 24px;
+    border-radius: 10px;
+    background: #f4f6f5;
+    scrollbar-width: thin;
+  }
+  body #main > .sidebar.sticky .profile_box > .author__avatar img {
+    max-width: 180px;
+  }
+  body #main > .sidebar.sticky .profile_box .author__urls li {
+    line-height: 1.6;
+  }
+  body #main > .sidebar.sticky .profile_box .author__urls a {
+    padding: 6px 0;
+  }
+}
+/* The actual theme sets $large to 1200px, not the default 925px.
+   Below that width the original site is single-column, so do not pin the profile. */
+@media (max-width: 1199px) {
+  body #main > .sidebar.sticky {
+    position: static !important;
+    top: auto !important;
+    transform: none !important;
+    float: none;
+    width: 100%;
+    margin-bottom: 1em;
+  }
+  body #main > .sidebar.sticky .profile_box {
+    width: 100%;
+    max-width: 440px;
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 auto;
+  }
+}
+</style>

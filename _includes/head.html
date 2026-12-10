@@ -11,9 +11,9 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261210-4">
-<link rel="stylesheet" href="{{ '/assets/css/magnetic-menu.css' | relative_url }}?v=20261210-4">
-<link rel="stylesheet" href="{{ '/assets/css/floating-nav.css' | relative_url }}?v=20261210-4">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261210-6">
+<link rel="stylesheet" href="{{ '/assets/css/magnetic-menu.css' | relative_url }}?v=20261210-6">
+<link rel="stylesheet" href="{{ '/assets/css/floating-nav.css' | relative_url }}?v=20261210-6">
 
 <meta http-equiv="cleartype" content="on">
 <base target="_blank">
@@ -131,12 +131,12 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
   });
 </script>
 
-<!-- ACADEMIC-SIDEBAR-WIDE-V5 -->
-<style id="academic-sidebar-wide-v5">
+<!-- ACADEMIC-SIDEBAR-WIDE-V6 -->
+<style id="academic-sidebar-wide-v6">
 /* Wider academic profile column — preserve existing nav and profile content. */
 #main {
   --academic-sidebar-width: clamp(260px, 24%, 360px);
-  --academic-column-gap: clamp(32px, 3.4vw, 60px);
+  --academic-column-gap: clamp(28px, 2.4vw, 44px);
 }
 @media (min-width: 1200px) {
   /* Fallback for browsers without :has(). The original page uses floats. */
@@ -159,6 +159,14 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
   }
   @supports selector(:has(*)) {
     body #main:has(> .sidebar.sticky + article.page) {
+      /* Override the theme container cap; give both columns room. */
+      box-sizing: border-box;
+      width: 100% !important;
+      max-width: 1920px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding-left: clamp(16px, calc(2vw - 8px), 40px) !important;
+      padding-right: clamp(16px, calc(2vw - 8px), 40px) !important;
       display: grid;
       grid-template-columns: var(--academic-sidebar-width) minmax(0, 1fr);
       column-gap: var(--academic-column-gap);
@@ -195,8 +203,7 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
     padding: 6px 0;
   }
 }
-/* The actual theme sets $large to 1200px, not the default 925px.
-   Below that width the original site is single-column, so do not pin the profile. */
+/* Keep the V5 desktop cutoff at 1200px; explicitly stack both columns below it. */
 @media (max-width: 1199px) {
   body #main > .sidebar.sticky {
     position: static !important;
@@ -205,6 +212,15 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
     float: none;
     width: 100%;
     margin-bottom: 1em;
+  }
+  body #main > .sidebar.sticky + article.page {
+    box-sizing: border-box;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
   }
   body #main > .sidebar.sticky .profile_box {
     width: 100%;

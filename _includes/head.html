@@ -11,9 +11,9 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261210-6">
-<link rel="stylesheet" href="{{ '/assets/css/magnetic-menu.css' | relative_url }}?v=20261210-6">
-<link rel="stylesheet" href="{{ '/assets/css/floating-nav.css' | relative_url }}?v=20261210-6">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261210-7">
+<link rel="stylesheet" href="{{ '/assets/css/magnetic-menu.css' | relative_url }}?v=20261210-7">
+<link rel="stylesheet" href="{{ '/assets/css/floating-nav.css' | relative_url }}?v=20261210-7">
 
 <meta http-equiv="cleartype" content="on">
 <base target="_blank">
@@ -228,6 +228,59 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
     max-height: none !important;
     overflow: visible !important;
     margin: 0 auto;
+  }
+}
+</style>
+
+<!-- ACADEMIC-CONTINUOUS-SIDEBAR-V8 -->
+<style id="academic-continuous-sidebar-v8">
+/* Keep V6's column widths and sticky positioning. Paint the column, not the card. */
+body #main > .sidebar.sticky .profile_box {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body #main > .sidebar.sticky { background: #f4f6f5; }
+@media (min-width: 1200px) {
+  body #main:has(> .sidebar.sticky + article.page) {
+    --academic-outer-padding: clamp(16px, calc(2vw - 8px), 40px);
+    margin-top: 0 !important;
+    padding-top: 1em !important;
+    isolation: isolate;
+  }
+  /* A full-height grid background layer: the sticky profile remains independent. */
+  body #main:has(> .sidebar.sticky + article.page)::before {
+    content: "" !important;
+    display: block !important;
+    grid-area: 1 / 1 / 2 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: -1em;
+    /* Preserve the existing white outer gutter to the left of the sidebar. */
+    margin-left: 0;
+    background: #f4f6f5;
+    border-right: 1px solid #e4e9e6;
+    pointer-events: none;
+    z-index: 0;
+  }
+  body #main:has(> .sidebar.sticky + article.page) > .sidebar.sticky {
+    grid-area: 1 / 1 / 2 / 2;
+    align-self: start;
+    z-index: 1;
+    background: transparent !important;
+  }
+  body #main:has(> .sidebar.sticky + article.page) > article.page {
+    grid-area: 1 / 2 / 2 / 3;
+    min-width: 0;
+  }
+}
+@media (max-width: 1199px) {
+  /* A single unified profile region when the layout stacks. */
+  body #main > .sidebar.sticky {
+    background: #f4f6f5;
+    border: 0;
+    border-radius: 0;
   }
 }
 </style>

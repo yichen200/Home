@@ -1,0 +1,62 @@
+/* One shared highlight; keep Greedy Navigation's measured list unchanged. */
+#site-nav.floating-nav { isolation: isolate; min-width: 0; }
+#site-nav.floating-nav .visible-links {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  border-radius: 999px;
+}
+#site-nav.floating-nav .visible-links li {
+  background: transparent;
+  padding: 0;
+  font-weight: 400;
+}
+#site-nav.floating-nav .visible-links a,
+#site-nav.floating-nav .visible-links li:first-child a,
+#site-nav.floating-nav .visible-links li:last-child a {
+  margin: 0 2px;
+  padding: 9px 13px;
+  border-radius: 999px;
+  background: transparent;
+  color: #615e55;
+  white-space: nowrap;
+  line-height: 1.4;
+  text-decoration: none;
+}
+#site-nav.floating-nav .visible-links a::before { display: none; }
+#site-nav.floating-nav .visible-links a:hover,
+#site-nav.floating-nav .visible-links a[aria-current="location"],
+#site-nav.floating-nav .visible-links a:focus-visible { color: #165740; }
+#site-nav.floating-nav a:focus-visible { outline: 2px solid #35705D; outline-offset: -2px; }
+#site-nav.floating-nav .floating-nav-highlight {
+  display: block;
+  position: absolute;
+  z-index: 0;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-radius: 999px;
+  background: #fffdf7;
+  box-shadow: 0 1px 4px rgb(62 52 28 / 12%), inset 0 0 0 1px rgb(120 106 76 / 10%);
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: center;
+  transition: opacity 120ms ease;
+}
+#site-nav.floating-nav .floating-nav-highlight.is-visible { opacity: 1; }
+#site-nav.floating-nav .magnetic-menu-button { z-index: 2; }
+#site-nav.floating-nav .hidden-links { z-index: 3; max-width: 100%; background: #fffdf7; }
+#site-nav.floating-nav .hidden-links li,
+#site-nav.floating-nav .hidden-links a { background: transparent; }
+#site-nav.floating-nav .hidden-links a:hover,
+#site-nav.floating-nav .hidden-links a[aria-current="location"] { background: #e6eee8; color: #165740; }
+@media (max-width: 480px) {
+  #site-nav.floating-nav .visible-links a,
+  #site-nav.floating-nav .visible-links li:first-child a,
+  #site-nav.floating-nav .visible-links li:last-child a { padding: 9px 10px; }
+  #site-nav.floating-nav .hidden-links a { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #site-nav.floating-nav .floating-nav-highlight { transition: none; }
+}

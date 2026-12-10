@@ -1,38 +1,41 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
+      <nav id="site-nav" class="greedy-nav floating-nav" aria-label="Main navigation">
+        <button type="button" class="magnetic-menu-button" aria-label="More navigation links" aria-controls="site-nav-overflow" aria-expanded="false">
+          <span class="magnetic-menu-icon" aria-hidden="true"></span>
+        </button>
+        <span class="floating-nav-highlight" aria-hidden="true"></span>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
-            <a href="#homepage">Homepage</a>
+            <a href="{{ '/' | relative_url }}#top" target="_self">Homepage</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#about-me">About Me</a>
+            <a href="{{ '/' | relative_url }}#about-me" target="_self">About Me</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#news">News</a>
+            <a href="{{ '/' | relative_url }}#news" target="_self">News</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#publications">Publications</a>
+            <a href="{{ '/' | relative_url }}#publications" target="_self">Publications</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#research-project">Research Project</a>
+            <a href="{{ '/' | relative_url }}#research-project" target="_self">Research Project</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#internships">Internships</a>
+            <a href="{{ '/' | relative_url }}#internships" target="_self">Internships</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#services-activities">Service & Activities</a>
+            <a href="{{ '/' | relative_url }}#services-activities" target="_self">Service & Activities</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#honors-awards">Honors & Awards</a>
+            <a href="{{ '/' | relative_url }}#honors-awards" target="_self">Honors & Awards</a>
           </li>
           <li class="masthead__menu-item">
-            <a href="#educations">Educations</a>
+            <a href="{{ '/' | relative_url }}#educations" target="_self">Educations</a>
           </li>
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul id="site-nav-overflow" class="hidden-links hidden"></ul>
       </nav>
     </div>
   </div>

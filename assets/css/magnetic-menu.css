@@ -1,0 +1,64 @@
+/* Navigation-only magnetic button; no global button styles are changed. */
+#site-nav .magnetic-menu-button {
+  --ul-mag-x: 0px;
+  --ul-mag-y: 0px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #35705D;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transform: translate3d(var(--ul-mag-x), var(--ul-mag-y), 0);
+  z-index: 2;
+}
+
+#site-nav .magnetic-menu-button.hidden { display: none; }
+#site-nav .magnetic-menu-button:hover { color: #165740; }
+#site-nav .magnetic-menu-button:focus-visible {
+  outline: 2px solid #35705D;
+  outline-offset: 2px;
+}
+
+#site-nav .magnetic-menu-icon {
+  position: relative;
+  display: block;
+  width: 26px;
+  height: 20px;
+  pointer-events: none;
+}
+#site-nav .magnetic-menu-icon::before,
+#site-nav .magnetic-menu-icon::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: width 180ms ease, transform 180ms ease, top 180ms ease;
+}
+#site-nav .magnetic-menu-icon::before { width: 26px; top: 5px; }
+#site-nav .magnetic-menu-icon::after { width: 17px; top: 13px; }
+#site-nav .magnetic-menu-button:hover .magnetic-menu-icon::after { width: 26px; }
+#site-nav .magnetic-menu-button[aria-expanded="true"] .magnetic-menu-icon::before {
+  width: 26px;
+  top: 9px;
+  transform: rotate(45deg);
+}
+#site-nav .magnetic-menu-button[aria-expanded="true"] .magnetic-menu-icon::after {
+  width: 26px;
+  top: 9px;
+  transform: rotate(-45deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  #site-nav .magnetic-menu-button { transform: none; }
+  #site-nav .magnetic-menu-icon::before,
+  #site-nav .magnetic-menu-icon::after { transition: none; }
+}

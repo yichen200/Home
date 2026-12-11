@@ -1,0 +1,35 @@
+/* Recent news: isolated styles, loaded in the document head. */
+#main .sidebar .sidebar-news-panel {
+  box-sizing: border-box; width: 100%; max-width: 440px;
+  margin: 0 auto; padding: 10px clamp(18px, 1.55vw, 28px) 24px;
+  color: #454d49; font-family: "Avenir Next", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  overflow-wrap: anywhere; scroll-margin-top: calc(var(--academic-nav-height, 72px) + 16px);
+}
+#main .sidebar .sidebar-news-title {
+  display: grid; grid-template-columns: 20px minmax(0,1fr); align-items: center; gap: 12px;
+  margin: 0 0 14px; padding: 16px 0 0; border-top: 1px solid #d9dfdb;
+  font-family: inherit; font-size: 1.14rem; font-weight: 700; line-height: 1.35; color: #283530;
+}
+#main .sidebar .sidebar-news-list { list-style: none; margin: 0; padding: 0; }
+#main .sidebar .sidebar-news-item {
+  display: grid; grid-template-columns: 20px minmax(0,1fr); gap: 12px; align-items: start;
+  margin: 0 0 16px; padding: 0; color: #454d49; font-family: inherit;
+  font-size: .94rem; line-height: 1.6; white-space: normal;
+}
+#main .sidebar .sidebar-news-item:last-child { margin-bottom: 0; }
+#main .sidebar .sidebar-news-icon { display: block; width: 20px; height: 20px; max-width: 20px; color: #283530; }
+#main .sidebar .sidebar-news-item .sidebar-news-icon { margin-top: 2px; }
+#main .sidebar .sidebar-news-copy { min-width: 0; }
+#main .sidebar .sidebar-news-copy time { display: block; color: #454d49; font-size: .86rem; line-height: 1.5; margin: 0 0 4px; font-weight: 500; }
+#main .sidebar .sidebar-news-copy p { margin: 0; font: inherit; color: inherit; }
+#main .sidebar #news::before, #main .sidebar #news::after { content: none; display: none; }
+@media (min-width: 1200px) {
+  body #main > .sidebar.sticky:has(.sidebar-news-panel) {
+    max-height: calc(100vh - var(--academic-nav-height, 72px) - 24px);
+    max-height: calc(100dvh - var(--academic-nav-height, 72px) - 24px);
+    overflow-y: auto; scrollbar-width: thin;
+  }
+  body #main > .sidebar.sticky:has(.sidebar-news-panel) .profile_box { max-height: none !important; overflow: visible !important; }
+  #main .sidebar .sidebar-news-panel { max-width: none; }
+}
+@media (max-width: 1199px) { #main .sidebar .sidebar-news-panel { padding-top: 0; } }

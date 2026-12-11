@@ -11,37 +11,111 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261210-4">
-<link rel="stylesheet" href="{{ '/assets/css/magnetic-menu.css' | relative_url }}?v=20261210-4">
-<link rel="stylesheet" href="{{ '/assets/css/floating-nav.css' | relative_url }}?v=20261210-4">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261210-7">
+<link rel="stylesheet" href="{{ '/assets/css/magnetic-menu.css' | relative_url }}?v=20261210-7">
+<link rel="stylesheet" href="{{ '/assets/css/floating-nav.css' | relative_url }}?v=20261210-7">
 
 <meta http-equiv="cleartype" content="on">
 <base target="_blank">
-<!-- NAV-SIDEBAR-V3 -->
-<style id="academic-nav-sidebar-v3">
-/* NAV-SIDEBAR-V3: final scoped overrides, loaded after the theme. */
-:root { --academic-nav-height: 72px; }
+<!-- NAV-SIDEBAR-V4 -->
+<style id="academic-nav-sidebar-v4">
+:root {
+  --academic-nav-height: 72px;
+  --nav-bg: #1f2a27;
+  --nav-border: #2f3d39;
+  --nav-text: #e8eeeb;
+  --nav-text-muted: #d5dfda;
+  --nav-text-active: #173d32;
+  --nav-pill-bg: #f4f6f5;
+  --nav-pill-border: rgba(255,255,255,0.12);
+  --nav-focus: #8fcbb2;
+}
+
+/* Dark masthead */
 body .masthead,
 body .masthead .masthead__inner-wrap,
 body .masthead .masthead__menu,
-body .masthead #site-nav { background-color: #f4f6f5 !important; }
-body .masthead { border-bottom: 1px solid #dfe5e1 !important; position: sticky; top: 0; z-index: 20; }
+body .masthead #site-nav {
+  background-color: var(--nav-bg) !important;
+}
+body .masthead {
+  border-bottom: 1px solid var(--nav-border) !important;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 10px 24px rgba(20, 28, 25, 0.08);
+}
 body .masthead #site-nav .visible-links,
 body .masthead #site-nav .visible-links li,
-body .masthead #site-nav .visible-links a { background-color: transparent !important; }
-body .masthead #site-nav .floating-nav-highlight { background-color: #ffffff !important; }
-body .masthead #site-nav .visible-links a { color: #454d49; }
+body .masthead #site-nav .visible-links a {
+  background-color: transparent !important;
+}
+body .masthead #site-nav .floating-nav-highlight {
+  background-color: var(--nav-pill-bg) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16), inset 0 0 0 1px var(--nav-pill-border) !important;
+}
+body .masthead #site-nav .visible-links a {
+  color: var(--nav-text) !important;
+}
 body .masthead #site-nav .visible-links a:hover,
-body .masthead #site-nav .visible-links a[aria-current="location"] { color: #165740; }
-/* Same desktop breakpoint as the original theme. Keep its existing column widths. */
+body .masthead #site-nav .visible-links a[aria-current="location"],
+body .masthead #site-nav .visible-links a:focus-visible {
+  color: var(--nav-text-active) !important;
+}
+body .masthead #site-nav a:focus-visible {
+  outline: 2px solid var(--nav-focus) !important;
+  outline-offset: -2px;
+}
+body .masthead #site-nav .magnetic-menu-button {
+  background: transparent !important;
+  color: var(--nav-text) !important;
+}
+body .masthead #site-nav .magnetic-menu-icon,
+body .masthead #site-nav .magnetic-menu-icon::before,
+body .masthead #site-nav .magnetic-menu-icon::after {
+  background: currentColor !important;
+}
+body .masthead #site-nav .hidden-links {
+  background: #ffffff !important;
+  border: 1px solid #dfe5e1 !important;
+  box-shadow: 0 16px 36px rgba(18, 25, 22, 0.14) !important;
+}
+body .masthead #site-nav .hidden-links a {
+  color: #454d49 !important;
+}
+body .masthead #site-nav .hidden-links a:hover,
+body .masthead #site-nav .hidden-links a[aria-current="location"] {
+  background: #eef3f0 !important;
+  color: #165740 !important;
+}
+
+/* Keep the profile visible below the sticky masthead on desktop. */
 @media (min-width: 925px) {
-  body #main > .sidebar.sticky { position: -webkit-sticky !important; position: sticky !important; top: calc(var(--academic-nav-height) + 16px) !important; transform: none !important; align-self: start; }
-  body #main > .sidebar.sticky .profile_box { box-sizing: border-box; max-height: calc(100vh - var(--academic-nav-height) - 32px) !important; max-height: calc(100dvh - var(--academic-nav-height) - 32px) !important; overflow-y: auto !important; }
+  body #main > .sidebar.sticky {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+    top: calc(var(--academic-nav-height) + 16px) !important;
+    transform: none !important;
+    align-self: start;
+  }
+  body #main > .sidebar.sticky .profile_box {
+    box-sizing: border-box;
+    max-height: calc(100vh - var(--academic-nav-height) - 32px) !important;
+    max-height: calc(100dvh - var(--academic-nav-height) - 32px) !important;
+    overflow-y: auto !important;
+  }
   body #main > .sidebar.sticky .profile_box > * { flex-shrink: 0; }
 }
 @media (max-width: 924px) {
-  body #main > .sidebar.sticky { position: static !important; top: auto !important; transform: none !important; }
-  body #main > .sidebar.sticky .profile_box { max-height: none !important; overflow: visible !important; }
+  body #main > .sidebar.sticky {
+    position: static !important;
+    top: auto !important;
+    transform: none !important;
+  }
+  body #main > .sidebar.sticky .profile_box {
+    max-height: none !important;
+    overflow: visible !important;
+  }
 }
 </style>
 <script>
@@ -57,12 +131,12 @@ body .masthead #site-nav .visible-links a[aria-current="location"] { color: #165
   });
 </script>
 
-<!-- ACADEMIC-SIDEBAR-WIDE-V4 -->
-<style id="academic-sidebar-wide-v4">
+<!-- ACADEMIC-SIDEBAR-WIDE-V6 -->
+<style id="academic-sidebar-wide-v6">
 /* Wider academic profile column — preserve existing nav and profile content. */
 #main {
   --academic-sidebar-width: clamp(260px, 24%, 360px);
-  --academic-column-gap: clamp(32px, 3.4vw, 60px);
+  --academic-column-gap: clamp(48px, 4vw, 80px);
 }
 @media (min-width: 1200px) {
   /* Fallback for browsers without :has(). The original page uses floats. */
@@ -85,6 +159,14 @@ body .masthead #site-nav .visible-links a[aria-current="location"] { color: #165
   }
   @supports selector(:has(*)) {
     body #main:has(> .sidebar.sticky + article.page) {
+      /* Override the theme container cap; give both columns room. */
+      box-sizing: border-box;
+      width: 100% !important;
+      max-width: 1920px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding-left: clamp(16px, calc(2vw - 8px), 40px) !important;
+      padding-right: clamp(24px, 2.2vw, 48px) !important;
       display: grid;
       grid-template-columns: var(--academic-sidebar-width) minmax(0, 1fr);
       column-gap: var(--academic-column-gap);
@@ -121,8 +203,7 @@ body .masthead #site-nav .visible-links a[aria-current="location"] { color: #165
     padding: 6px 0;
   }
 }
-/* The actual theme sets $large to 1200px, not the default 925px.
-   Below that width the original site is single-column, so do not pin the profile. */
+/* Keep the V5 desktop cutoff at 1200px; explicitly stack both columns below it. */
 @media (max-width: 1199px) {
   body #main > .sidebar.sticky {
     position: static !important;
@@ -131,6 +212,15 @@ body .masthead #site-nav .visible-links a[aria-current="location"] { color: #165
     float: none;
     width: 100%;
     margin-bottom: 1em;
+  }
+  body #main > .sidebar.sticky + article.page {
+    box-sizing: border-box;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
   }
   body #main > .sidebar.sticky .profile_box {
     width: 100%;
@@ -141,3 +231,59 @@ body .masthead #site-nav .visible-links a[aria-current="location"] { color: #165
   }
 }
 </style>
+
+<!-- ACADEMIC-CONTINUOUS-SIDEBAR-V8 -->
+<style id="academic-continuous-sidebar-v8">
+/* Keep V6's column widths and sticky positioning. Paint the column, not the card. */
+body #main > .sidebar.sticky .profile_box {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body #main > .sidebar.sticky { background: #f4f6f5; }
+@media (min-width: 1200px) {
+  body #main:has(> .sidebar.sticky + article.page) {
+    --academic-outer-padding: clamp(16px, calc(2vw - 8px), 40px);
+    margin-top: 0 !important;
+    padding-top: 1em !important;
+    isolation: isolate;
+  }
+  /* A full-height grid background layer: the sticky profile remains independent. */
+  body #main:has(> .sidebar.sticky + article.page)::before {
+    content: "" !important;
+    display: block !important;
+    grid-area: 1 / 1 / 2 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: -1em;
+    /* Preserve the existing white outer gutter to the left of the sidebar. */
+    margin-left: 0;
+    background: #f4f6f5;
+    border-right: 1px solid #e4e9e6;
+    pointer-events: none;
+    z-index: 0;
+  }
+  body #main:has(> .sidebar.sticky + article.page) > .sidebar.sticky {
+    grid-area: 1 / 1 / 2 / 2;
+    align-self: start;
+    z-index: 1;
+    background: transparent !important;
+  }
+  body #main:has(> .sidebar.sticky + article.page) > article.page {
+    grid-area: 1 / 2 / 2 / 3;
+    min-width: 0;
+  }
+}
+@media (max-width: 1199px) {
+  /* A single unified profile region when the layout stacks. */
+  body #main > .sidebar.sticky {
+    background: #f4f6f5;
+    border: 0;
+    border-radius: 0;
+  }
+}
+</style>
+
+<!-- Recent news stylesheet -->
+<link rel="stylesheet" href="{{ '/assets/css/sidebar-news.css' | relative_url }}?v=20261211-2">

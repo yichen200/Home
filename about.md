@@ -110,8 +110,8 @@ redirect_from:
   <div class="pub-year-cards">
     <article class="pub-card" aria-labelledby="pub-p13">
       <h3 class="pub-title" id="pub-p13"><span style="color: #225843;">“Right now, it’s the wild west”: qualitative insights into the security, privacy, and safety of teleoperated Connected and Autonomous Vehicles (CAVs).</span></h3>
-      <p class="pub-authors"><b>Yichen Luo</b>, Victor Olaiya, Sidi Lu, and Adwait Nadkarni.</p>
-      <p class="pub-venue">The 48th IEEE Symposium on Security and Privacy (S&amp;P), Montreal, Canada, May 2027.</p>
+      <p class="pub-authors"><b>Yichen Luo<sup>*</sup></b>, Victor Olaiya<sup>*</sup>, Sidi Lu, and Adwait Nadkarni. <span style="font-size: 0.9em; color: #48564e;">(* Equal contribution)</span></p>
+      <p class="pub-venue">The 48th IEEE Symposium on Security and Privacy (S&amp;P), Montreal, Canada.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
@@ -120,7 +120,7 @@ redirect_from:
     <article class="pub-card" aria-labelledby="pub-p12">
       <h3 class="pub-title" id="pub-p12"><a href="https://sidilu.org/paper/SAVER-camera.pdf" target="_blank" rel="noopener noreferrer">SAVER: scene-aware vision-language reinforcement learning framework for adaptive perception in SDVs</a></h3>
       <p class="pub-authors">FNU Sumaiya, <b>Yichen Luo</b>, Peipei Zhou, Sidi Lu, and Zheng Dong.</p>
-      <p class="pub-venue">IEEE Internet of Things Journal (accepted, November 2026).</p>
+      <p class="pub-venue">IEEE Internet of Things Journal.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sidilu.org/paper/SAVER-camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">Journal</a>
@@ -134,7 +134,7 @@ redirect_from:
     <article class="pub-card" aria-labelledby="pub-p11">
       <h3 class="pub-title" id="pub-p11"><a href="https://sidilu.org/paper/VLM_Augumented_Perception_SEC25_EdgeCAV_camera.pdf">Context-aware perception: VLM-augmented all-weather detection for Autonomous Driving</a></h3>
       <p class="pub-authors">Johora Akter Polin, <b>Yichen Luo</b>, and Sidi Lu.</p>
-      <p class="pub-venue">ACM/IEEE Symposium on Edge Computing (SEC) / International Workshop on Edge Computing for Connected and Autonomous Vehicles, Washington, D.C., Dec, 2025.</p>
+      <p class="pub-venue">ACM/IEEE Symposium on Edge Computing (SEC) / International Workshop on Edge Computing for Connected and Autonomous Vehicles, Washington, D.C.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sidilu.org/paper/VLM_Augumented_Perception_SEC25_EdgeCAV_camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://acm-ieee-sec.org/2025/" target="_blank" rel="noopener noreferrer">Workshop</a>
@@ -143,7 +143,7 @@ redirect_from:
     <article class="pub-card" aria-labelledby="pub-p10">
       <h3 class="pub-title" id="pub-p10"><a href="https://sidilu.org/paper/OTA_VTC'25_Camera.pdf" target="_blank" rel="noopener noreferrer">Incremental over-the-air update for software-defined vehicles with C-V2X</a></h3>
       <p class="pub-authors"><b>Yichen Luo</b> and Sidi Lu.</p>
-      <p class="pub-venue">IEEE 101st Vehicular Technology Conference (VTC), Oslo, Norway, June 2025.</p>
+      <p class="pub-venue">IEEE 101st Vehicular Technology Conference (VTC), Oslo, Norway.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sidilu.org/paper/OTA_VTC'25_Camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://events.vtsociety.org/vtc2025-spring/" target="_blank" rel="noopener noreferrer">Conference</a>
@@ -152,7 +152,7 @@ redirect_from:
     <article class="pub-card" aria-labelledby="pub-p9">
       <h3 class="pub-title" id="pub-p9"><a href="https://sidilu.org/paper/sensys25-final878.pdf">Mitigating in-transit vision noise for enhanced vehicle safety</a></h3>
       <p class="pub-authors"><b>Yichen Luo</b>, Junzhou Chen, Xinyu Chen, and Sidi Lu.</p>
-      <p class="pub-venue">The 23rd ACM Conference on Embedded Networked Sensor Systems (SenSys), Irvine, CA, May 2025.</p>
+      <p class="pub-venue">The 23rd ACM Conference on Embedded Networked Sensor Systems (SenSys), Irvine, CA.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sidilu.org/paper/sensys25-final878.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://sensys.acm.org/2025/" target="_blank" rel="noopener noreferrer">Conference</a>
@@ -191,7 +191,7 @@ redirect_from:
       <p class="pub-venue">IEEE Internet of Things Journal.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="{{ '/pdf/IOTJ_24_Towards_Real-Time.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
-        <a class="pub-resource" href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">Conference</a>
+        <a class="pub-resource" href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">Journal</a>
       </div>
       <details class="pub-disclosure">
         <summary class="pub-toggle">

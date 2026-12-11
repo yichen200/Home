@@ -1,0 +1,38 @@
+/* Branded masthead only. Keep existing Greedy Navigation and floating highlight. */
+body .masthead.academic-brand-nav .masthead__inner-wrap {
+  box-sizing: border-box;
+  width: 100%; max-width: 1920px;
+  margin: 0 auto;
+  padding: calc(.5em + 5px) clamp(16px, 3vw, 56px) !important;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: clamp(12px, 2.5vw, 48px);
+}
+body .masthead.academic-brand-nav .masthead__inner-wrap::before,
+body .masthead.academic-brand-nav .masthead__inner-wrap::after { display: none; content: none; }
+body .masthead.academic-brand-nav .academic-nav-brand {
+  flex: 0 0 auto;
+  color: #f4f6f5 !important; background: transparent !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 1.7vw, 29px);
+  font-weight: 700; line-height: 1.15; letter-spacing: -.025em;
+  text-decoration: none; white-space: nowrap;
+  padding: 5px 0; margin: 0; border: 0;
+}
+body .masthead.academic-brand-nav .academic-nav-brand:hover { color: #fff !important; }
+body .masthead.academic-brand-nav .academic-nav-brand:focus-visible { outline: 2px solid #8fcbb2; outline-offset: 4px; }
+body .masthead.academic-brand-nav .masthead__menu { flex: 1 1 0; min-width: 0; width: auto; float: none; margin: 0; }
+body .masthead.academic-brand-nav #site-nav.floating-nav { width: 100%; min-width: 78px; min-height: 44px; position: relative; display: flow-root; }
+/* Intrinsic list width is required by the original Greedy Navigation script. */
+body .masthead.academic-brand-nav #site-nav .visible-links {
+  display: table; width: max-content; max-width: none;
+  margin: 0 0 0 auto; padding: 0; clear: none;
+}
+body .masthead.academic-brand-nav #site-nav .visible-links li { display: table-cell; margin: 0; vertical-align: middle; }
+body .masthead.academic-brand-nav #site-nav .magnetic-menu-button:not(.hidden) ~ .visible-links { margin-right: 74px; }
+body .masthead.academic-brand-nav #site-nav .hidden-links { width: max-content; max-width: min(280px, calc(100vw - 32px)); margin-top: 8px; }
+body .masthead.academic-brand-nav #site-nav .hidden-links li { display: block; margin: 0; white-space: normal; }
+body .masthead.academic-brand-nav #site-nav .hidden-links a { white-space: normal; }
+@media (max-width: 600px) {
+  body .masthead.academic-brand-nav .masthead__inner-wrap { gap: 12px; padding-left: 16px !important; padding-right: 16px !important; }
+  body .masthead.academic-brand-nav .academic-nav-brand { font-size: 21px; }
+}

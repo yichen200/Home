@@ -7,8 +7,37 @@
 }
 #main .sidebar .sidebar-news-title {
   display: grid; grid-template-columns: 20px minmax(0,1fr); align-items: center; gap: 12px;
-  margin: 0 0 14px; padding: 16px 0 0; border-top: 1px solid #d9dfdb;
+  margin: 0 0 14px; padding: 16px 0 0; border-top: 0; position: relative;
   font-family: inherit; font-size: 1.14rem; font-weight: 700; line-height: 1.35; color: #283530;
+}
+/* Decorative divider: two fine rules and a hollow central diamond.
+   Attach to the heading, not #news (whose pseudo-elements are disabled). */
+#main .sidebar .sidebar-news-title::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  margin: 0;
+  background: linear-gradient(to right,
+    #8b9a92 0%, #8b9a92 calc(50% - 13px),
+    transparent calc(50% - 13px), transparent calc(50% + 13px),
+    #8b9a92 calc(50% + 13px), #8b9a92 100%);
+  pointer-events: none;
+}
+#main .sidebar .sidebar-news-title::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: .5px; left: 50%;
+  width: 8px; height: 8px;
+  box-sizing: border-box;
+  margin: 0;
+  border: 1.5px solid #35705d;
+  background: transparent;
+  box-shadow: none;
+  transform: translate(-50%, -50%) rotate(45deg);
+  pointer-events: none;
 }
 #main .sidebar .sidebar-news-list { list-style: none; margin: 0; padding: 0; }
 #main .sidebar .sidebar-news-item {

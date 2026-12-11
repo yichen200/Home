@@ -1,0 +1,30 @@
+/* Honors only. Keep the shared Education stylesheet unchanged. */
+#main .page__content .academic-honors-minimal .honors-minimal-list {
+  list-style: disc outside;
+  margin: 0;
+  padding: 0 0 0 1.15em;
+  color: #29332e;
+  font-size: 14px;
+  line-height: 1.55;
+}
+#main .page__content .academic-honors-minimal .honors-minimal-list > li {
+  display: list-item;
+  margin: 0 0 5px;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+#main .page__content .academic-honors-minimal .honors-minimal-list > li:last-child { margin-bottom: 0; }
+#main .page__content .academic-honors-minimal .honors-minimal-list > li::marker { color: #789087; font-size: .8em; }
+#main .page__content .academic-honors-minimal .honors-minimal-date {
+  color: #596b61;
+  font-size: .9em;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px) {
+  #main .page__content .academic-honors-minimal .honors-minimal-list { line-height: 1.6; }
+}

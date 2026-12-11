@@ -15,12 +15,8 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<link rel="stylesheet" href="{{ '/assets/css/publication-cards.css' | relative_url }}">
-<script defer src="{{ '/assets/js/publication-cards.js' | relative_url }}"></script>
-
-
 <span class='anchor' id='about-me'></span>
-# <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">⭐ Short Bio</span>
+# <span style="font-weight: 700; color: #263B34; font-size: 28px;">Short Bio</span>
 <p style="font-family: Arial, sans-serif;">
     Hello! I am Yichen Luo, a Ph.D. student in Computer Science at 
     <a href="https://www.wm.edu/" target="_blank" style="color: #35705D; text-decoration: underline;">William & Mary</a>, 
@@ -41,16 +37,83 @@ redirect_from:
 # <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">📜 Publications </span>
 
 
+<div class="pub-component" markdown="0">
+<style>
+/* Scoped to the Publications section; no changes to research projects or navigation. */
+.pub-list {
+  --pub-green: #35705d;
+  --pub-ink: #323b37;
+  --pub-muted: #555e59;
+  --pub-border: #dce3de;
+  font-family: Arial, sans-serif;
+  color: var(--pub-ink);
+  width: 100%;
+  min-width: 0;
+}
+.pub-list .pub-year-group { display: grid; grid-template-columns: minmax(56px, 68px) minmax(0, 1fr); gap: 14px; margin: 0 0 22px; }
+.pub-list .pub-year { margin: 12px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: var(--pub-muted); border: 0; padding: 0; }
+.pub-list .pub-year-cards { display: grid; gap: 12px; min-width: 0; }
+.pub-list .pub-card { box-sizing: border-box; min-width: 0; border: 1px solid var(--pub-border); border-radius: 12px; background: #fff; padding: 16px 18px; overflow-wrap: anywhere; transition: border-color .2s ease, box-shadow .25s ease; }
+.pub-list .pub-card:has(details[open]) { border-color: #b2c7bb; box-shadow: 0 4px 16px rgba(22,87,64,.07); }
+.pub-list .pub-title { margin: 0 0 7px; padding: 0; border: 0; font-size: 17px; font-weight: 600; line-height: 1.45; }
+.pub-list .pub-title a { color: var(--pub-green); text-decoration: none; }
+.pub-list .pub-title a:hover { text-decoration: underline; }
+.pub-list .pub-authors, .pub-list .pub-venue { font-size: 14px; line-height: 1.6; margin: 0 0 4px; font-weight: 400; }
+.pub-list .pub-venue { color: var(--pub-muted); }
+.pub-list .pub-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.pub-list .pub-resource { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; color: var(--pub-green); background: #f5f8f5; border: 1px solid #dfe8e1; border-radius: 7px; padding: 5px 10px; min-height: 34px; font-size: 13px; line-height: 1.3; font-weight: 500; text-decoration: none; }
+.pub-list .pub-resource:hover { background: #e8f0eb; text-decoration: none; }
+.pub-list .pub-disclosure { margin: 10px 0 0; border-top: 1px solid #e9eeea; }
+.pub-list .pub-toggle { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 40px; padding: 8px 0 0; cursor: pointer; list-style: none; color: var(--pub-green); font-size: 14px; font-weight: 600; touch-action: manipulation; user-select: none; box-sizing: border-box; }
+.pub-list .pub-toggle::-webkit-details-marker { display: none; }
+.pub-list .pub-toggle::marker { content: ''; }
+.pub-list .pub-toggle svg { flex: none; transition: transform .28s ease; }
+.pub-list .pub-less, .pub-list .pub-disclosure[open] .pub-more { display: none; }
+.pub-list .pub-disclosure[open] .pub-less { display: inline; }
+.pub-list .pub-disclosure[open] .pub-toggle svg { transform: rotate(180deg); }
+.pub-list .pub-reveal { min-width: 0; }
+.pub-list .pub-abstract { margin: 8px 0 0; padding: 12px 14px; border-left: 3px solid #82a693; border-radius: 0 7px 7px 0; background: #f7f9f7; }
+.pub-list .pub-abstract p { margin: 0; color: var(--pub-ink); font-size: 14px; line-height: 1.75; font-weight: 400; text-align: left; }
+.pub-list a:focus-visible, .pub-list summary:focus-visible { outline: 2px solid var(--pub-green); outline-offset: 3px; }
+@media (max-width: 900px) {
+  .pub-list .pub-year-group { grid-template-columns: minmax(0,1fr); gap: 8px; }
+  .pub-list .pub-year { margin: 0; font-size: 18px; }
+  .pub-list .pub-card { padding: 14px; }
+  .pub-list .pub-title { font-size: 16px; }
+  .pub-list .pub-resource, .pub-list .pub-toggle { min-height: 44px; }
+  .pub-list .pub-abstract { padding: 10px 11px; }
+  .pub-list .pub-abstract p { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .pub-list *, .pub-list *::before, .pub-list *::after { transition: none !important; animation: none !important; } }
+
+/* Defensive resets for the existing Jekyll theme. */
+.pub-list { box-sizing: border-box; max-width: 100%; container-type: inline-size; }
+.pub-list .pub-year-group, .pub-list .pub-year-cards, .pub-list .pub-card { width: 100%; max-width: 100%; box-sizing: border-box; }
+.pub-list a::before, .pub-list a::after { content: none !important; display: none !important; }
+.pub-list .pub-card { overflow-wrap: break-word; overflow-wrap: anywhere; }
+.pub-list .pub-title a { display: inline; }
+.pub-list .pub-resource { max-width: 100%; min-height: 44px; }
+.pub-list .pub-toggle { min-height: 44px; }
+.pub-list .pub-toggle svg { display: block; width: 18px; height: 18px; max-width: 18px; max-height: 18px; }
+.pub-list .pub-disclosure:not([open]) > .pub-reveal { display: none; }
+@container (max-width: 620px) {
+  .pub-list .pub-year-group { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .pub-list .pub-year { margin: 0; font-size: 18px; }
+  .pub-list .pub-card { padding: 14px; }
+  .pub-list .pub-title { font-size: 16px; }
+}
+
+</style>
 <div class="pub-list" markdown="0">
 <section class="pub-year-group" aria-labelledby="pub-year-2024">
   <h2 class="pub-year" id="pub-year-2024">2024</h2>
   <div class="pub-year-cards">
     <article class="pub-card" aria-labelledby="pub-2024-1">
-      <h3 class="pub-title" id="pub-2024-1"><a href="./pdf/SEC24-VEC.pdf">An Efficient Data Transmission Framework for Connected Vehicles</a></h3>
+      <h3 class="pub-title" id="pub-2024-1"><a href="{{ '/pdf/SEC24-VEC.pdf' | relative_url }}">An Efficient Data Transmission Framework for Connected Vehicles</a></h3>
       <p class="pub-authors"><b>Yichen Luo</b>, Yongtao Yao, Junzhou Chen, Sidi Lu, and Weisong Shi.</p>
       <p class="pub-venue">The 9th ACM/IEEE Symposium on Edge Computing (SEC), Rome, Italy.</p>
       <div class="pub-links" aria-label="Publication resources">
-        <a class="pub-resource" href="./pdf/SEC24-VEC.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+        <a class="pub-resource" href="{{ '/pdf/SEC24-VEC.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://drive.google.com/file/d/17voEyOaxGxl2kotKK8oH6yGPm6_HoXTP/view?usp=sharing" target="_blank" rel="noopener noreferrer">Video</a>
         <a class="pub-resource" href="https://drive.google.com/file/d/1aquo75jCKTwzXN7moM1T5BfhhcfT3Kh_/view?usp=sharing" target="_blank" rel="noopener noreferrer">Poster</a>
         <a class="pub-resource" href="https://acm-ieee-sec.org/2024/" target="_blank" rel="noopener noreferrer">Conference</a>
@@ -68,11 +131,11 @@ redirect_from:
       </details>
     </article>
     <article class="pub-card" aria-labelledby="pub-2024-2">
-      <h3 class="pub-title" id="pub-2024-2"><a href="./pdf/IOTJ_24_Towards_Real-Time.pdf">Towards Real-Time and Efficient Perception Workflows in Software-Defined Vehicles</a></h3>
+      <h3 class="pub-title" id="pub-2024-2"><a href="{{ '/pdf/IOTJ_24_Towards_Real-Time.pdf' | relative_url }}">Towards Real-Time and Efficient Perception Workflows in Software-Defined Vehicles</a></h3>
       <p class="pub-authors">Sumaiya, Reza Jafarpourmarzouni, <b>Yichen Luo</b>, Sidi Lu, and Zheng Dong.</p>
       <p class="pub-venue">IEEE Internet of Things Journal.</p>
       <div class="pub-links" aria-label="Publication resources">
-        <a class="pub-resource" href="./pdf/IOTJ_24_Towards_Real-Time.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+        <a class="pub-resource" href="{{ '/pdf/IOTJ_24_Towards_Real-Time.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
       <details class="pub-disclosure">
@@ -88,11 +151,11 @@ redirect_from:
       </details>
     </article>
     <article class="pub-card" aria-labelledby="pub-2024-3">
-      <h3 class="pub-title" id="pub-2024-3"><a href="./pdf/MOST24-Raindrop.pdf">Impact of Raindrops on Camera-Based Detection in Software-Defined Vehicles</a></h3>
+      <h3 class="pub-title" id="pub-2024-3"><a href="{{ '/pdf/MOST24-Raindrop.pdf' | relative_url }}">Impact of Raindrops on Camera-Based Detection in Software-Defined Vehicles</a></h3>
       <p class="pub-authors"><b>Yichen Luo</b>, Daoxuan Xu, Gang Zhou, Yifan Sun, and Sidi Lu.</p>
       <p class="pub-venue">IEEE International Conference on Mobility, Operations, Services, and Technologies (MOST), Dallas, TX.</p>
       <div class="pub-links" aria-label="Publication resources">
-        <a class="pub-resource" href="./pdf/MOST24-Raindrop.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+        <a class="pub-resource" href="{{ '/pdf/MOST24-Raindrop.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://drive.google.com/file/d/1yBGxDYc8-d9_UiVdmmfR_kt42lkxN1K6/view?usp=sharing" target="_blank" rel="noopener noreferrer">Poster</a>
         <a class="pub-resource" href="https://ieeemobility.org/MOST2024/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
@@ -134,6 +197,52 @@ redirect_from:
   </div>
 </section>
 </div>
+<script>
+/* Native details/summary with progressive animation; no React dependency. */
+(() => {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('.pub-list .pub-disclosure').forEach(details => {
+    const summary = details.querySelector('summary');
+    const panel = details.querySelector('.pub-reveal');
+    if (!summary || !panel || typeof panel.animate !== 'function') return;
+    let animation = null;
+    let desired = details.open;
+    const reset = () => { panel.style.removeProperty('height'); panel.style.removeProperty('overflow'); panel.style.removeProperty('opacity'); };
+    summary.addEventListener('click', event => {
+      if (reduced.matches) {
+        if (animation) { animation.cancel(); animation = null; }
+        reset();
+        // Complete any pending close before allowing the native toggle.
+        details.open = desired;
+        desired = !details.open;
+        return;
+      }
+      event.preventDefault();
+      const from = details.open ? panel.getBoundingClientRect().height : 0;
+      const opacity = details.open ? Number(getComputedStyle(panel).opacity) : 0;
+      if (animation) { animation.cancel(); animation = null; }
+      reset();
+      desired = !desired;
+      if (desired) details.open = true;
+      const to = desired ? panel.getBoundingClientRect().height : 0;
+      panel.style.overflow = 'hidden';
+      const current = panel.animate([
+        { height: `${from}px`, opacity },
+        { height: `${to}px`, opacity: desired ? 1 : 0 }
+      ], { duration: 300, easing: 'cubic-bezier(.22, 1, .36, 1)', fill: 'both' });
+      animation = current;
+      current.onfinish = () => {
+        if (animation !== current) return;
+        if (!desired) details.open = false;
+        current.cancel(); animation = null; reset();
+      };
+    });
+    details.addEventListener('toggle', () => { if (!animation) desired = details.open; });
+  });
+})();
+
+</script>
+</div>
 
 
 <div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
@@ -141,148 +250,7 @@ redirect_from:
 
 
 <br>
-<span class='anchor' id='research-project'></span>
-# <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">📚 Research Project</span>
-
-<h2 style="font-size: 24px; font-family: Arial, sans-serif;">🕰️ PhD Journey</h2>
-
-<!-- OTA-->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Currently</div><img src='proj_img/OTA-draft.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<div class="paper-item"> <a href="#" style="margin-left: -5px;">Incremental over-the-air (OTA) updates for software-defined vehicles</a> </div>
-
-<em>My role: Project Leader</em>
-- Propose a software OTA update framework for software-defined vehicles (SDVs), leveraging a robotic vehicle and an industry-grade roadside unit (RSU)
-- Develop RSU- and vehicle-side mechanisms to support incremental updates, enhancing efficiency in software version management
-- Assess the performance of Cellular Vehicle-to-Everything (C-V2X) technology, combining V2X and 5G, along with Wi-Fi communication for efficient OTA transmission.
-</div>
-</div>
-
-
-<!-- SEC-VEC-->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2024 Spring</div><img src='proj_img/SEC-hardware.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<div class="paper-item"> <a href="pdf/SEC24-VEC.pdf" style="margin-left: -5px;">An Efficient Data Transmission Framework for Connected Vehicles</a> </div>
-
-<em>My role: Project Leader</em>
-- <span style="text-decoration: underline; text-decoration-thickness: 2px;">
-  Two Reinforcement Learning (RL) Policies:</span> We design two vehicle-based RL policies (tracking-driven and similarity-driven) to dynamically TCS vehicles based on real-time driving conditions.
-- <span style="text-decoration: underline; text-decoration-thickness: 2px;"> Vehicle-EdgeServer-Cloud (VEC) Framework:</span> This framework integrates adaptive compression mechanisms to streamline information flow: vehicles perform real-time object detection on compressed data, EdgeServers reconstruct scenes as needed, and the cloud aggregates results for continuous model updates across the network.
-</div>
-</div>
-
-<!-- MOST-Raindrop-->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2023 Fall</div><img src='proj_img/rain_frame.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<div class="paper-item"> <a href="pdf/MOST24-Raindrop.pdf" style="margin-left: -5px;">Impact of Raindrops on Camera-Based Detection in Software-Defined Vehicles</a> </div>
-
-<em>My role: Project Leader</em>
-- Conduct a comprehensive qualitative analysis of raindrops during daytime and nighttime.
-- Design a quantitative analysis to assess the diverse influences of raindrops.
-- Develop and propose two innovative methods to effectively eliminate the detrimental influence of raindrops, enhancing the robustness and reliability of the system.
-</div>
-</div>
-
-<!-- DEMO in PhD -->
-<h2 style="font-size: 20px; font-family: Arial, sans-serif;">🎥 DEMO</h2>
-<div class="paper-box" style="position: relative; top: -20px;">
-  <div class="gif-container" style="position: relative; top: -10px; display: flex; justify-content: space-between; align-items: flex-start;">
-    <!-- image and Description -->
-    <div class="gif-item" style="flex: 1; text-align: center;">
-      <div class="label" style="color: #fff; font-size: 12px; margin-bottom: 10px; background-color: #165740; padding: 5px 10px; display: inline-block;">Simulation</div>
-      <img src="proj_img/CARLA_manu.gif" alt="GIF 1" style="width: auto; height: 170px; object-fit: cover;">
-      <div>
-        <p style="margin-top: 5px; font-size: 12px;">Manual control in CARLA.</p>
-      </div> 
-    </div>
-    <div class="gif-item" style="flex: 1; text-align: center;">
-      <div class="label" style="color: #fff; font-size: 12px; margin-bottom: 10px; background-color: #165740; padding: 5px 10px; display: inline-block;">Robotic Vehicle</div>
-      <img src="proj_img/ROS_Vehicle.gif" alt="GIF 2" style="width: auto; height: 170px; object-fit: cover;">
-      <div>
-        <p style="margin-top: 5px; font-size: 12px;">Robotic vehicle on the track map.</p>
-      </div>
-    </div>
-    <div class="gif-item" style="flex: 1; text-align: center;">
-      <div class="label" style="color: #fff; font-size: 12px; margin-bottom: 10px; background-color: #165740; padding: 5px 10px; display: inline-block;">Robotic Vehicle</div>
-      <img src="proj_img/robot_detect.gif" alt="GIF 3" style="width: auto; height: 170px; object-fit: cover;">
-      <div>
-        <p style="margin-top: 5px; font-size: 12px;">Visual data captured by the robotic vehicle.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-
-<h2 style="font-size: 24px; font-family: Arial, sans-serif;">🌱 Undergraduate Journey</h2>
-
-
-<!-- Lit-->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2023 Summar</div><img src='proj_img/Lit.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<div class="paper-item"> <a href="https://kororinpas.github.io/talks/programme_3" style="margin-left: -5px;">Lit-Cite</a> </div>
-<span>Manager: <a href="https://kororinpas.github.io/" target="_blank" style="color: #35705D; text-decoration: underline;">Zekai Shen</a></span><br>
-<em>My role: Project Member</em>
-- Lit_Cite is an AI-driven software tool utilizing Retriever-Augmented Generation (RAG) technology to streamline the citation process for researchers.
-- Users upload a PDF to create a library of potential citations, with the software extracting key information. Highlighted sentences are matched to relevant citations using a word vector algorithm, which is then automatically added.
-- The program won a Third Prize in China's First National Large Language Model Innovation and Creative Application Competition. 
-    <a href="https://kororinpas.github.io/awards/award-1/" target="_blank" style="text-decoration: none; font-family: Arial, sans-serif; font-size: 14px;">🏆 [Award] </a>
-</div>
-</div>
-
-<!-- Plastic Runway-->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2022 Fall - 2023 Spring</div><img src='proj_img/plastic-sys.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-<div class="paper-item"> <a href="https://link.springer.com/content/pdf/10.1007/978-3-031-53404-1_12.pdf" style="margin-left: -5px;">Plastic Runway Surface Damage Detection System</a> </div>
-<em>Team: Shuaidi Shan, Xinlei Wang, Yichen Luo</em><br>
-<em>My role: Project Leader</em>
-- Utilize Raspberry Pi 3B+ and a vehicle-mounted video camera for collecting picture information; also employ Wi-Fi, TCP Protocol, and Secure Shell (SSH) for communication between the upper computer and the lower computer.
-- For the front-end and back-end, I build the web page with Django and enable the picture uploading function through POST requests. The customer runs YOLOX to conduct tests and receives output from the client. I also create the database with MySQL to support the front-end.
-- Modify underlying algorithms by adopting traditional computer vision and pruning methods to improve recognition accuracy and speed.
-</div>
-</div>
-
-
-<!-- Greenhouse -->
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2020 Fall - 2021 Spring</div><img src='proj_img/Greenhouse.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-<div class="paper-item"> <a href="#" style="margin-left: -5px;">IoT Technology in Agriculture: Designing an Intelligent Greenhouse</a> </div>
-<em>Team: Maoxuan Yao, Yichen Luo</em>
-- Utilizing LoRa (Long Range) technology for wireless communication between sensors ensures lower power consumption. Development with TPYboardv102 includes configuring vital parameters such as temperature, moisture, and illumination intensity to enable real-time monitoring and transmission in the greenhouse.
-- Collaborating on the greenhouse model involves setting up various equipment for performance testing in labs. Conducting field surveys of nearby farms provides inspiration for designing a more intelligent and energy-efficient system.
-- Learning and documenting demand analyses and product descriptions for embedded temperature controllers involve drawing flowcharts. Adopting Unified Modeling Language (UML) enhances the description of system commands written in Python, improving user comprehension.
-</div>
-</div>
-
-
-<!-- DEMO -->
-<h2 style="font-size: 20px; font-family: Arial, sans-serif;">🎥 DEMO</h2>
-<div class="paper-box" style="position: relative; top: -20px;">
-  <div class="gif-container" style="position: relative; top: -10px;">
-    <!-- 图片和文字说明 -->
-    <div class="gif-item">
-      <div class="label" style="color: #fff; font-size: 12px; margin-bottom: 10px; background-color: #165740; padding: 5px 10px; display: inline-block;">Greenhouse</div>
-      <img src="proj_img/GreenHouse.gif" alt="GIF 1">
-      <div>
-        <p style="position: relative; top: 5px; font-size: 12px;">Laboratory Environment</p>
-      </div> 
-    </div>
-    <div class="gif-item">
-      <div class="label" style="color: #fff; font-size: 12px; margin-bottom: 10px; background-color: #165740; padding: 5px 10px; display: inline-block;">Line-Following Robot Car</div>
-      <img src="proj_img/car.gif" alt="GIF 2">
-      <div>
-        <p style="position: relative; top: 5px; font-size: 12px;">
-        The vehicle leverages infrared sensors to analyze and interpret the path
-        </p>
-      </div>
-    </div>
-  </div>
-</div>
+{% include research-projects.html %}
 
 <span class='anchor' id='internships'></span>
 # <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">💻 Internships </span>

@@ -103,7 +103,7 @@ redirect_from:
   <h2 class="pub-year" id="pub-year-2026">2026</h2>
   <div class="pub-year-cards">
     <article class="pub-card" aria-labelledby="pub-p13">
-      <h3 class="pub-title" id="pub-p13"><span style="color: #225843;">“Right now, it’s the wild west”: qualitative insights into the security, privacy, and safety of teleoperated Connected and Autonomous Vehicles (CAVs).</span></h3>
+      <h3 class="pub-title" id="pub-p13"><span style="color: #225843;">“Right now, it’s the wild west”: qualitative insights into the security, privacy, and safety of teleoperated Connected and Autonomous Vehicles (CAVs)</span></h3>
       <p class="pub-authors"><b>Yichen Luo<sup>*</sup></b>, Victor Olaiya<sup>*</sup>, Sidi Lu, and Adwait Nadkarni. <span style="font-size: 0.9em; color: #48564e;">(* Equal contribution)</span></p>
       <p class="pub-venue">The 48th IEEE Symposium on Security and Privacy (S&amp;P), Montreal, Canada.</p>
       <div class="pub-links" aria-label="Publication resources">

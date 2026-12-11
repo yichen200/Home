@@ -22,9 +22,14 @@ redirect_from:
     <a href="https://www.wm.edu/" target="_blank" style="color: #35705D; text-decoration: underline;">William & Mary</a>, 
     under the mentorship of 
     <a href="https://sidilu.org/" target="_blank" style="color: #35705D; text-decoration: underline;">Dr. Sidi Lu</a>. 
-    I earned my B.E. degree from Shanghai Dianji University in 2023. My research interests span the <em> Internet of Things, 
-    autonomous driving, sensor systems, edge intelligence, and vehicle computing </em>. I focus on designing innovative solutions 
+    I earned my B.E. degree from Shanghai Dianji University in 2023. I focus on designing innovative solutions 
     for connected and intelligent vehicles, leveraging cutting-edge technologies to enhance performance and safety.
+</p>
+<p style="font-family: Arial, sans-serif; margin-bottom: 0.5em;">
+    <strong>Area:</strong> <strong>Edge computing, vehicle computing</strong> (especially at the intersection of machine learning and network systems, applying AI devices in real-world scenarios).
+</p>
+<p style="font-family: Arial, sans-serif;">
+    <strong>Topics:</strong> <strong>Software-defined vehicles</strong> (e.g., connected and autonomous vehicles), <strong>embedded and cyber-physical systems for autonomous platforms</strong> (e.g., Over-the-Air Updates, Vehicle-to-Everything communication, edge intelligence), <strong>safety-critical AI systems</strong> (e.g., Vision-Language Models, Mixture-of-Experts, reinforcement learning).
 </p>
 
 <div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>

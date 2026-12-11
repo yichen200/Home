@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yichen Luo's Homepage"
-description              : "Research Interests: Internet of Things, Wireless Sensor Network, Sensor Systems"
+description              : "Research Interests: Edge Computing, Vehicle Computing, Embedded and Cyber-Physical Systems, Safety-Critical AI Systems"
 repository               : "yichen/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : yichen200
+  github           :
   google_plus      :
   keybase          :
   instagram        :

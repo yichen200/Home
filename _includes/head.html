@@ -136,7 +136,7 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
 /* Wider academic profile column — preserve existing nav and profile content. */
 #main {
   --academic-sidebar-width: clamp(260px, 24%, 360px);
-  --academic-column-gap: clamp(28px, 2.4vw, 44px);
+  --academic-column-gap: clamp(48px, 4vw, 80px);
 }
 @media (min-width: 1200px) {
   /* Fallback for browsers without :has(). The original page uses floats. */
@@ -166,7 +166,7 @@ body .masthead #site-nav .hidden-links a[aria-current="location"] {
       margin-left: auto !important;
       margin-right: auto !important;
       padding-left: clamp(16px, calc(2vw - 8px), 40px) !important;
-      padding-right: clamp(16px, calc(2vw - 8px), 40px) !important;
+      padding-right: clamp(24px, 2.2vw, 48px) !important;
       display: grid;
       grid-template-columns: var(--academic-sidebar-width) minmax(0, 1fr);
       column-gap: var(--academic-column-gap);
@@ -284,3 +284,6 @@ body #main > .sidebar.sticky { background: #f4f6f5; }
   }
 }
 </style>
+
+<!-- Recent news stylesheet -->
+<link rel="stylesheet" href="{{ '/assets/css/sidebar-news.css' | relative_url }}?v=20261211-2">

@@ -55,7 +55,7 @@
   #main .sidebar .sidebar-news-photo:hover img { transform: scale(1.035); }
 }
 
-/* Image-led news: use the entire news content width, not the text-indent column. */
+/* Full-width news photo below the title and description. */
 #main .sidebar .sidebar-news-list > .sidebar-news-talk {
   display: block;
   width: 100%;
@@ -65,7 +65,7 @@
 #main .sidebar .sidebar-news-talk > .sidebar-news-photo {
   width: 100%;
   max-width: 100%;
-  margin: 0 0 7px;
+  margin: 7px 0 0;
   border-radius: 4px;
 }
 #main .sidebar .sidebar-news-talk > .sidebar-news-copy {
@@ -86,3 +86,21 @@
   margin: 0;
 }
 #main .sidebar .sidebar-news-talk-heading .sidebar-news-talk-label { margin: 0; }
+
+/* Use the document scroll on the homepage. This stylesheet is loaded only
+   by sidebar-news.html; do not change sticky positioning on other pages. */
+body #main > .sidebar.sticky {
+  position: static !important;
+  top: auto !important;
+  bottom: auto !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  transform: none !important;
+  scrollbar-width: auto;
+}
+body #main > .sidebar.sticky .profile_box {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}

@@ -1,0 +1,36 @@
+/* Academic website guide: isolated, nonmodal, progressively enhanced. */
+#yl-guide { --guide-green: #225843; --guide-ink: #29332e; --guide-border: #dce5df; position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: calc(max(18px, env(safe-area-inset-bottom)) + 54px); z-index: 19; font: 14px/1.45 "Avenir Next", "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; color: var(--guide-ink); text-align: left; }
+#yl-guide, #yl-guide * { box-sizing: border-box; }
+#yl-guide [hidden] { display: none !important; }
+#yl-guide button { font: inherit; cursor: pointer; text-transform: none; margin: 0; box-shadow: none; }
+#yl-guide button:focus-visible, #yl-guide a:focus-visible { outline: 2px solid #54836d; outline-offset: 2px; }
+#yl-guide .yl-guide-launch { display: flex; align-items: center; gap: 8px; margin-left: auto; padding: 4px 12px 4px 4px; min-height: 48px; background: #f7faf8; border: 1px solid #c5d1ca; border-radius: 99px; color: var(--guide-green); box-shadow: 0 3px 14px #1f2a2724; font-weight: 600; }
+#yl-guide .yl-guide-launch img { display: block; width: 45px; height: 45px; border: 0; border-radius: 50%; object-fit: cover; margin: 0; }
+#yl-guide .yl-guide-panel, #yl-guide .yl-guide-hint { position: absolute; right: 0; bottom: calc(100% + 10px); width: min(320px, calc(100vw - 36px)); background: #fff; border: 1px solid #c5d1ca; border-radius: 12px; box-shadow: 0 8px 30px rgba(31,42,39,.18); }
+#yl-guide .yl-guide-panel { max-height: min(620px, calc(100vh - 152px)); max-height: min(620px, calc(100dvh - 152px)); overflow: auto; overscroll-behavior: contain; }
+#yl-guide .yl-guide-top { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; background: #fff; color: var(--guide-green); font-weight: 700; }
+#yl-guide .yl-guide-close { background: transparent; border: 0; color: #52635b; font-size: 22px; line-height: 1; min-width: 32px; min-height: 32px; padding: 0; border-radius: 6px; }
+#yl-guide .yl-guide-close:hover { background: #edf3ee; }
+#yl-guide .yl-guide-hero { display: block; width: 100%; height: auto; max-height: 215px; object-fit: contain; background: #e8efe8; margin: 0; border: 0; }
+#yl-guide .yl-guide-options { display: grid; padding: 5px 11px 8px; gap: 0; }
+#yl-guide .yl-guide-options a { color: var(--guide-green); background: transparent; display: grid; grid-template-columns: 20px minmax(0,1fr) 12px; align-items: center; gap: 9px; padding: 8px 6px; margin: 0; text-decoration: none; border-radius: 6px; border-bottom: 1px solid #edf1ee; line-height: 1.35; }
+#yl-guide .yl-guide-options a:last-child { border-bottom: 0; }
+#yl-guide .yl-guide-options a:hover, #yl-guide .yl-guide-options a:focus-visible { background: #eff5f0; }
+#yl-guide .yl-guide-options a::before, #yl-guide .yl-guide-options a::after { content: none !important; }
+#yl-guide .yl-guide-options strong { display: block; font-size: 14px; font-weight: 600; }
+#yl-guide .yl-guide-options small { display: block; color: #52635b; font-size: 11.5px; margin-top: 2px; }
+#yl-guide svg { display: block; flex: none; }
+#yl-guide .yl-guide-later { display: block; width: 100%; padding: 9px; color: #52635b; background: transparent; border: 0; border-top: 1px solid #edf1ee; font-size: 12px; }
+#yl-guide .yl-guide-later:hover { color: #225843; background: #f4f7f5; }
+#yl-guide .yl-guide-hint { padding: 12px; }
+#yl-guide .yl-guide-hint .yl-guide-close { float: right; }
+#yl-guide .yl-guide-hint p { margin: 0 28px 9px 0; font-size: 13px; }
+#yl-guide .yl-guide-hint button.yl-guide-demo { padding: 7px 12px; border: 1px solid #225843; border-radius: 5px; color: #fff; background: #225843; font-size: 13px; }
+@media (prefers-reduced-motion: no-preference) {
+  #yl-guide .yl-guide-panel:not([hidden]), #yl-guide .yl-guide-hint:not([hidden]) { animation: yl-guide-in 210ms ease-out both; }
+  #yl-guide .yl-guide-launch { transition: transform 180ms ease; }
+}
+@keyframes yl-guide-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+@media (hover:hover) and (pointer:fine) { #yl-guide .yl-guide-launch:hover { transform: translateY(-2px); } }
+@media (max-width: 600px) { #yl-guide { right: max(12px, env(safe-area-inset-right)); bottom: calc(max(12px, env(safe-area-inset-bottom)) + 52px); } #yl-guide .yl-guide-launch { padding: 3px; } #yl-guide .yl-guide-launch span { display: none; } #yl-guide .yl-guide-panel, #yl-guide .yl-guide-hint { width: min(310px, calc(100vw - 24px)); } #yl-guide .yl-guide-hero { max-height: 155px; } }
+@media (prefers-reduced-motion: reduce) { #yl-guide *, #yl-guide *::before, #yl-guide *::after { animation: none !important; transition: none !important; } #yl-guide .yl-guide-launch:hover { transform: none; } }

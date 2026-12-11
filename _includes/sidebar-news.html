@@ -1,17 +1,19 @@
-<link rel="stylesheet" href="{{ '/assets/css/sidebar-news-media.css' | relative_url }}?v=20261211-talk1">
+<link rel="stylesheet" href="{{ '/assets/css/sidebar-news-media.css' | relative_url }}?v=20261211-talk-wide2">
 <section id="news" class="sidebar-news-panel" aria-labelledby="sidebar-news-title">
   <h2 id="sidebar-news-title" class="sidebar-news-title"><svg class="sidebar-news-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M7 5v14M11 9h3v4h-3zM17 9h1m-1 4h1m-7 3h7"/></svg><span>Recent news</span></h2>
   <ul class="sidebar-news-list">
     <!-- Research talks: add a <time datetime="YYYY-MM">[Month YYYY]</time> when the event date is confirmed. -->
     <li class="sidebar-news-item sidebar-news-talk">
-      <svg class="sidebar-news-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="13" rx="1.5"/><path d="M8 21l4-5 4 5M7 8h10M7 12h6"/></svg>
+      <a class="sidebar-news-photo" href="{{ '/images/news/research-talk-carla.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View research talk photo in a new tab">
+      <img src="{{ '/images/news/research-talk-carla.jpg' | relative_url }}" alt="Research presentation showing weather simulation and LiDAR in CARLA" width="1024" height="768" loading="lazy" decoding="async">
+      <span class="sidebar-news-photo-expand" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-8 8M10 20H4v-6m0 6 8-8"/></svg></span>
+      </a>
       <div class="sidebar-news-copy">
-        <span class="sidebar-news-talk-label">Research talk</span>
+        <div class="sidebar-news-talk-heading">
+          <svg class="sidebar-news-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="13" rx="1.5"/><path d="M8 21l4-5 4 5M7 8h10M7 12h6"/></svg>
+          <span class="sidebar-news-talk-label">Research talk</span>
+        </div>
         <p>CARLA weather simulation and LiDAR sensing.</p>
-        <a class="sidebar-news-photo" href="{{ '/images/news/research-talk-carla.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="View research talk photo in a new tab">
-          <img src="{{ '/images/news/research-talk-carla.jpg' | relative_url }}" alt="Research presentation showing weather simulation and LiDAR in CARLA" width="988" height="742" loading="lazy" decoding="async">
-          <span class="sidebar-news-photo-expand" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6m0-6-8 8M10 20H4v-6m0 6 8-8"/></svg></span>
-        </a>
       </div>
     </li>
     <li class="sidebar-news-item"><svg class="sidebar-news-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8.5" r="5.5"/><path d="m8.5 13-2 8 5.5-3 5.5 3-2-8"/></svg><div class="sidebar-news-copy"><time datetime="2024-12">[December 2024]</time><p>NSF ACM/IEEE Symposium on Edge Computing (SEC) Student Travel Grant.</p></div></li>

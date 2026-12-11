@@ -1,0 +1,37 @@
+/* Shared academic records: a compact, border-free list, not cards. */
+#main .page__content .academic-records {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: #29332e;
+  width: 100%; min-width: 0;
+  margin: 0 0 20px; padding: 0 0 12px;
+  border: 0; border-bottom: 1px solid #dfe5e1;
+}
+#main .page__content .academic-records .academic-records-heading {
+  font-size: 28px; font-weight: 700; line-height: 1.3;
+  color: #263b34; margin: 0 0 12px; padding: 0 0 8px;
+  border: 0; border-bottom: 1px solid #e5e9e6;
+}
+#main .page__content .academic-records .academic-records-list {
+  list-style: none; padding: 0; margin: 0;
+}
+#main .page__content .academic-records .academic-records-list > li {
+  display: grid; grid-template-columns: 160px minmax(0,1fr);
+  align-items: baseline; gap: 4px 16px; padding: 0;
+  margin: 0 0 7px; font-size: 14px; line-height: 1.55;
+  background: transparent; border: 0; min-width: 0;
+}
+#main .page__content .academic-records .academic-records-list > li:last-child { margin-bottom: 0; }
+#main .page__content .academic-records .academic-record-date {
+  color: #48564e; font-size: 14px; font-weight: 600;
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+#main .page__content .academic-records .academic-record-copy { min-width: 0; overflow-wrap: anywhere; }
+#main .page__content .academic-records .academic-record-name { color: #225843; font-size: 16px; font-weight: 700; }
+#main .page__content .academic-records .academic-record-degree { display: block; color: #48564e; font-size: 14px; }
+#main .page__content .academic-education .academic-records-list > li { margin-bottom: 12px; }
+#main .page__content .academic-education .academic-records-list > li:last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  #main .page__content .academic-records .academic-records-heading { font-size: 25px; }
+  #main .page__content .academic-records .academic-records-list > li { grid-template-columns: minmax(0,1fr); gap: 2px; margin-bottom: 10px; }
+}

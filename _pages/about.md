@@ -351,29 +351,6 @@ redirect_from:
 {% include services-activities.html %}
 
 <br>
-<span class='anchor' id='honors-awards'></span>
-<span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">🎖 Honors and Awards</span>
-<ul style="font-family: Arial, sans-serif;">
-  <li>Dec 2024: NSF ACM/IEEE Symposium on Edge Computing (SEC) Student Travel Grant.</li>
-  <li>Oct 2024: International Student Opportunity Scholarship at William & Mary.</li>
-  <li>July 2024: Research Assistant Fellowship, Vehicle Computing Lab.</li>
-  <li>May 2024: NSF IEEE International Conference on Mobility: Operations, Services, and Technologies (MOST) Student Travel Grant Award.</li>
-  <div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
-  
-  <li>2019 - 2023: Academic Excellence Scholarship, Shanghai Dianji Univ., Top 1%.</li>
-  <li>July 2023: Big Model Innovation and Creative Applications Competition, Top 1%.</li>
-  <li>May 2022 - May 2023: Research Leader in Shanghai 2022 College Student Innovation Competition.</li>
-  <li>2021: “MathorCup” National Mathematical Modeling Challenge for undergraduate.</li>
-  <li>May 2020 - May 2021: Research member in Shanghai 2020 College Student Innovation Competition.</li>
-</ul>
-<div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
+{% include honors-awards.html %}
 
-
-<span class='anchor' id='educations'></span>
-# <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">📖 Educations</span>
-
-<ul style="font-family: Arial, sans-serif;">
-  <li>2023.09 - current, William & Mary, USA.</li>
-  <li>2019.09 - 2023.06, Shanghai Dianji University, China.</li>
-</ul>
-<div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
+{% include education.html %}

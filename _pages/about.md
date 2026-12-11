@@ -119,12 +119,23 @@ redirect_from:
 
     <article class="pub-card" aria-labelledby="pub-p12">
       <h3 class="pub-title" id="pub-p12"><a href="https://sidilu.org/paper/SAVER-camera.pdf" target="_blank" rel="noopener noreferrer">SAVER: scene-aware vision-language reinforcement learning framework for adaptive perception in SDVs</a></h3>
-      <p class="pub-authors">FNU Sumaiya, <b>Yichen Luo</b>, Peipei Zhou, Sidi Lu, and Zheng Dong.</p>
+      <p class="pub-authors">Sumaiya, <b>Yichen Luo</b>, Peipei Zhou, Sidi Lu, and Zheng Dong.</p>
       <p class="pub-venue">IEEE Internet of Things Journal.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sidilu.org/paper/SAVER-camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">Journal</a>
       </div>
+      <details class="pub-disclosure">
+        <summary class="pub-toggle">
+          <span class="pub-toggle-label"><span class="pub-more">Abstract</span><span class="pub-less">Hide abstract</span></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"/></svg>
+        </summary>
+        <div class="pub-reveal">
+          <div class="pub-abstract">
+            <p>Driving scenes vary widely in weather, lighting, road type, and object density, yet most perception stacks still rely on a single detector tuned for global average accuracy. Across 21 state-of-the-art detectors, we observe large scene-dependent shifts in both accuracy and latency, showing that neither a single detector nor a fixed globally calibrated policy is sufficient across driving conditions for software-defined vehicles (SDVs). We present SAVER, a scene-aware perception orchestration framework that combines vision-language-model (VLM) reasoning with reinforcement learning (RL). Rather than introducing a separate VLM inference path, SAVER is designed to align with the growing use of language-grounded reasoning in automotive embedded software stacks, repurposing intermediate scene-reasoning signals to guide detector selection, risk-aware latency budgeting, and human-auditable explanation. Its structured three-stage VLM pipeline extracts scene context, estimates environment-driven difficulty and priority-object-driven complexity, and maps them to detector and budget decisions, while a lightweight RL memory uses past scenes, decisions, and rewards to stabilize routing over time and correct brittle one-shot choices. We further implement and evaluate seven routing baselines, spanning static context lookup, heuristic confidence-based policies, learned routing, retrieval-based routing, contextual bandit learning, and a DynamicDet-inspired difficulty-aware policy. Across these baselines, SAVER consistently achieves the highest accuracy while satisfying the corresponding latency budgets. Across DAWN, Ithaca365, and nuScenes, SAVER achieves performance close to the best static detector reference under latency constraints: VLM-only SAVER remains within about 1 to 3 mean Average Precision (mAP) points of this static reference, while adding RL further reduces the gap to about 0.5 to 2 points while consistently matching the best static detector reference baseline.</p>
+          </div>
+        </div>
+      </details>
     </article>
   </div>
 </section>
@@ -157,6 +168,17 @@ redirect_from:
         <a class="pub-resource" href="https://sidilu.org/paper/sensys25-final878.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://sensys.acm.org/2025/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
+      <details class="pub-disclosure">
+        <summary class="pub-toggle">
+          <span class="pub-toggle-label"><span class="pub-more">Abstract</span><span class="pub-less">Hide abstract</span></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"/></svg>
+        </summary>
+        <div class="pub-reveal">
+          <div class="pub-abstract">
+            <p>Software-defined vehicles (SDVs) rely on cameras for intelligent and safety-critical applications but face challenges from dynamic environmental noise, including weather and occlusions. Unlike static sensors, SDV cameras encounter noise patterns influenced by driving speed, a factor often overlooked in prior research. To address this gap, we conduct a quantitative analysis of the in-transit noise impact using data from public datasets, the CARLA simulator, a robotic vehicle, and a real vehicle. Our findings suggest that maintaining a speed below 40km/h may serve as a threshold for ensuring reliable camera-based applications under noisy urban conditions. In addition, we propose TransitNet, a novel model designed to mitigate in-transit camera noise and enhance driving safety, particularly at higher speeds. Compared to multiple baselines, experimental results show that TransitNet improves the F-measure by 5.1%, mAP@50 by 3.6%, and increases FPS by 56.7% across all datasets. We also provide detailed observations and insights from extensive testing.</p>
+          </div>
+        </div>
+      </details>
     </article>
   </div>
 </section>

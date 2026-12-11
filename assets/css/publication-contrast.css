@@ -73,3 +73,38 @@
   #main .page__content .pub-list *, #main .page__content .pub-list *::before,
   #main .page__content .pub-list *::after { transition: none !important; animation: none !important; }
 }
+
+
+/* Compact research-resource pills. Only the publication links are affected. */
+#main .page__content .pub-list .pub-links {
+  gap: 8px; margin-top: 12px; align-items: center;
+}
+#main .page__content .pub-list .pub-resource {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 32px; padding: 5px 12px; border-radius: 999px;
+  background: #e6eee9; border: 1px solid transparent;
+  color: #225843; font-size: 13px; font-weight: 600; line-height: 1.35;
+  text-decoration: none; white-space: nowrap;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+#main .page__content .pub-list .pub-resource:hover {
+  background: #225843; border-color: #225843; color: #fff; text-decoration: none;
+}
+#main .page__content .pub-list .pub-resource:active { background: #173d32; color: #fff; }
+/* Restore a resource-only icon after the old broken PDF pseudo-element reset. */
+#main .page__content .pub-list .pub-links a.pub-resource::before {
+  content: "" !important; display: block !important; flex: 0 0 15px;
+  width: 15px; height: 15px; margin: 0; background: currentColor;
+  -webkit-mask: var(--pub-resource-icon) center / contain no-repeat;
+  mask: var(--pub-resource-icon) center / contain no-repeat;
+}
+#main .page__content .pub-list .pub-resource { --pub-resource-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M13%205h6v6m0-6-9%209%22%2F%3E%3Cpath%20d%3D%22M19%2013v5a1%201%200%200%201-1%201H6a1%201%200%200%201-1-1V6a1%201%200%200%201%201-1h5%22%2F%3E%3C%2Fsvg%3E"); }
+#main .page__content .pub-list .pub-resource[href$=".pdf" i], #main .page__content .pub-list .pub-resource[href*=".pdf?" i] { --pub-resource-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M13%203H6a1%201%200%200%200-1%201v16a1%201%200%200%200%201%201h12a1%201%200%200%200%201-1V9z%22%2F%3E%3Cpath%20d%3D%22M13%203v6h6M8%2013h8M8%2017h5%22%2F%3E%3C%2Fsvg%3E"); }
+#main .page__content .pub-list .pub-resource[href*="17voEyOaxGxl2kotKK8oH6yGPm6_HoXTP"] { --pub-resource-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2214%22%20rx%3D%223%22%2F%3E%3Cpath%20d%3D%22m10%209%205%203-5%203z%22%2F%3E%3C%2Fsvg%3E"); }
+#main .page__content .pub-list .pub-resource[href*="1aquo75jCKTwzXN7moM1T5BfhhcfT3Kh_"], #main .page__content .pub-list .pub-resource[href*="1yBGxDYc8-d9_UiVdmmfR_kt42lkxN1K6"] { --pub-resource-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%2216%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M8%207h8M8%2011h8M8%2015h5%22%2F%3E%3C%2Fsvg%3E"); }
+@media (max-width: 900px), (pointer: coarse) {
+  #main .page__content .pub-list .pub-resource { min-height: 44px; padding: 8px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #main .page__content .pub-list .pub-resource { transition: none !important; }
+}

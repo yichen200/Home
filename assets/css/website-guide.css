@@ -34,3 +34,54 @@
 @media (hover:hover) and (pointer:fine) { #yl-guide .yl-guide-launch:hover { transform: translateY(-2px); } }
 @media (max-width: 600px) { #yl-guide { right: max(12px, env(safe-area-inset-right)); bottom: calc(max(12px, env(safe-area-inset-bottom)) + 52px); } #yl-guide .yl-guide-launch { padding: 3px; } #yl-guide .yl-guide-launch span { display: none; } #yl-guide .yl-guide-panel, #yl-guide .yl-guide-hint { width: min(310px, calc(100vw - 24px)); } #yl-guide .yl-guide-hero { max-height: 155px; } }
 @media (prefers-reduced-motion: reduce) { #yl-guide *, #yl-guide *::before, #yl-guide *::after { animation: none !important; transition: none !important; } #yl-guide .yl-guide-launch:hover { transform: none; } }
+
+
+/* Unified floating controls: avatar and back-to-top share a single visual rail. */
+#yl-guide {
+  right: max(18px, env(safe-area-inset-right));
+  bottom: calc(max(18px, env(safe-area-inset-bottom)) + 58px);
+}
+#yl-guide .yl-guide-launch {
+  box-sizing: border-box;
+  width: 48px; height: 48px; min-height: 48px;
+  display: grid; place-items: center; padding: 3px;
+  border-radius: 50%; background: #f7faf8;
+  border: 1px solid #c5d1ca;
+  box-shadow: 0 3px 12px rgba(31,42,39,.13);
+  position: relative;
+}
+#yl-guide .yl-guide-launch img { width: 40px; height: 40px; }
+#yl-guide .yl-guide-launch span {
+  display: block; position: absolute; right: calc(100% + 9px); top: 50%;
+  transform: translateY(-50%); white-space: nowrap; padding: 5px 9px;
+  color: #263b34; background: #fff; border: 1px solid #dce5df;
+  border-radius: 5px; font-size: 12px; line-height: 1.4;
+  opacity: 0; visibility: hidden; pointer-events: none;
+}
+#yl-guide .yl-guide-launch:focus-visible span { opacity: 1; visibility: visible; }
+@media (hover: hover) and (pointer: fine) {
+  #yl-guide .yl-guide-launch:hover span { opacity: 1; visibility: visible; }
+}
+#academic-back-top {
+  box-sizing: border-box; right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom)); width: 48px; height: 48px;
+  display: grid; place-items: center; padding: 0; border-radius: 50%;
+  color: #263b34; background: #f7faf8; border: 1px solid #c5d1ca;
+  box-shadow: 0 3px 12px rgba(31,42,39,.13);
+}
+#academic-back-top:hover { color: #225843; background: #e8f0eb; }
+#academic-back-top[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  #yl-guide, #academic-back-top { right: max(12px, env(safe-area-inset-right)); }
+  #yl-guide { bottom: calc(max(12px, env(safe-area-inset-bottom)) + 58px); }
+  #academic-back-top { bottom: max(12px, env(safe-area-inset-bottom)); }
+}
+/* Without a visible second control, anchor the avatar directly to the bottom. */
+@supports selector(body:has(*)) {
+  body:has(#academic-back-top[hidden]) #yl-guide,
+  body:not(:has(#academic-back-top)) #yl-guide { bottom: max(18px, env(safe-area-inset-bottom)); }
+  @media (max-width: 600px) {
+    body:has(#academic-back-top[hidden]) #yl-guide,
+    body:not(:has(#academic-back-top)) #yl-guide { bottom: max(12px, env(safe-area-inset-bottom)); }
+  }
+}

@@ -105,8 +105,8 @@ redirect_from:
 
 </style>
 <div class="pub-list" markdown="0">
-<section class="pub-year-group" aria-labelledby="pub-year-2027">
-  <h2 class="pub-year" id="pub-year-2027">2027</h2>
+<section class="pub-year-group" aria-labelledby="pub-year-2026">
+  <h2 class="pub-year" id="pub-year-2026">2026</h2>
   <div class="pub-year-cards">
     <article class="pub-card" aria-labelledby="pub-p13">
       <h3 class="pub-title" id="pub-p13"><span style="color: #225843;">“Right now, it’s the wild west”: qualitative insights into the security, privacy, and safety of teleoperated Connected and Autonomous Vehicles (CAVs).</span></h3>
@@ -116,16 +116,13 @@ redirect_from:
         <a class="pub-resource" href="https://sp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
     </article>
-  </div>
-</section>
-<section class="pub-year-group" aria-labelledby="pub-year-2026">
-  <h2 class="pub-year" id="pub-year-2026">2026</h2>
-  <div class="pub-year-cards">
+
     <article class="pub-card" aria-labelledby="pub-p12">
-      <h3 class="pub-title" id="pub-p12"><span style="color: #225843;">SAVER: scene-aware vision-language reinforcement learning framework for adaptive perception in SDVs</span></h3>
+      <h3 class="pub-title" id="pub-p12"><a href="https://sidilu.org/paper/SAVER-camera.pdf" target="_blank" rel="noopener noreferrer">SAVER: scene-aware vision-language reinforcement learning framework for adaptive perception in SDVs</a></h3>
       <p class="pub-authors">FNU Sumaiya, <b>Yichen Luo</b>, Peipei Zhou, Sidi Lu, and Zheng Dong.</p>
       <p class="pub-venue">IEEE Internet of Things Journal (accepted, November 2026).</p>
       <div class="pub-links" aria-label="Publication resources">
+        <a class="pub-resource" href="https://sidilu.org/paper/SAVER-camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://ieee-iotj.org/" target="_blank" rel="noopener noreferrer">Journal</a>
       </div>
     </article>
@@ -140,14 +137,15 @@ redirect_from:
       <p class="pub-venue">ACM/IEEE Symposium on Edge Computing (SEC) / International Workshop on Edge Computing for Connected and Autonomous Vehicles, Washington, D.C., Dec, 2025.</p>
       <div class="pub-links" aria-label="Publication resources">
         <a class="pub-resource" href="https://sidilu.org/paper/VLM_Augumented_Perception_SEC25_EdgeCAV_camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
-        <a class="pub-resource" href="https://acm-ieee-sec.org/2025/" target="_blank" rel="noopener noreferrer">Conference</a>
+        <a class="pub-resource" href="https://acm-ieee-sec.org/2025/" target="_blank" rel="noopener noreferrer">Workshop</a>
       </div>
     </article>
     <article class="pub-card" aria-labelledby="pub-p10">
-      <h3 class="pub-title" id="pub-p10"><span style="color: #225843;">Incremental over-the-air update for software-defined vehicles with C-V2X</span></h3>
+      <h3 class="pub-title" id="pub-p10"><a href="https://sidilu.org/paper/OTA_VTC'25_Camera.pdf" target="_blank" rel="noopener noreferrer">Incremental over-the-air update for software-defined vehicles with C-V2X</a></h3>
       <p class="pub-authors"><b>Yichen Luo</b> and Sidi Lu.</p>
       <p class="pub-venue">IEEE 101st Vehicular Technology Conference (VTC), Oslo, Norway, June 2025.</p>
       <div class="pub-links" aria-label="Publication resources">
+        <a class="pub-resource" href="https://sidilu.org/paper/OTA_VTC'25_Camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://events.vtsociety.org/vtc2025-spring/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
     </article>

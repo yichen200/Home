@@ -70,10 +70,17 @@ body .masthead #site-nav .magnetic-menu-button {
   background: transparent !important;
   color: var(--nav-text) !important;
 }
-body .masthead #site-nav .magnetic-menu-icon,
+/* Keep the icon container transparent; only its two strokes are painted. */
+body .masthead #site-nav .magnetic-menu-icon {
+  background: transparent !important;
+}
 body .masthead #site-nav .magnetic-menu-icon::before,
 body .masthead #site-nav .magnetic-menu-icon::after {
   background: currentColor !important;
+}
+body .masthead #site-nav .magnetic-menu-button:hover,
+body .masthead #site-nav .magnetic-menu-button[aria-expanded="true"] {
+  color: #ffffff !important;
 }
 body .masthead #site-nav .hidden-links {
   background: #ffffff !important;

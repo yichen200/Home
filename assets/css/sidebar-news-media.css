@@ -1,0 +1,56 @@
+/* Optional images for talk/news items; the original sidebar styles are untouched. */
+#main .sidebar .sidebar-news-talk-label {
+  display: block;
+  margin: 0 0 4px;
+  font-size: .86rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #35705d;
+}
+#main .sidebar .sidebar-news-photo {
+  display: block;
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 9px 0 2px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 5px;
+  background: #e5eae6;
+  text-decoration: none;
+  line-height: 0;
+}
+#main .sidebar .sidebar-news-photo::before,
+#main .sidebar .sidebar-news-photo::after { content: none !important; display: none !important; }
+#main .sidebar .sidebar-news-photo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
+#main .sidebar .sidebar-news-photo-expand {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 4px;
+  background: rgba(31,42,39,.78);
+  color: #fff;
+}
+#main .sidebar .sidebar-news-photo:focus-visible {
+  outline: 2px solid #35705d;
+  outline-offset: 3px;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main .sidebar .sidebar-news-photo img { transition: transform 200ms ease; }
+  #main .sidebar .sidebar-news-photo:hover img { transform: scale(1.035); }
+}

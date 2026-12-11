@@ -150,6 +150,17 @@ redirect_from:
         <a class="pub-resource" href="https://sidilu.org/paper/VLM_Augumented_Perception_SEC25_EdgeCAV_camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://acm-ieee-sec.org/2025/" target="_blank" rel="noopener noreferrer">Workshop</a>
       </div>
+      <details class="pub-disclosure">
+        <summary class="pub-toggle">
+          <span class="pub-toggle-label"><span class="pub-more">Abstract</span><span class="pub-less">Hide abstract</span></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"/></svg>
+        </summary>
+        <div class="pub-reveal">
+          <div class="pub-abstract">
+            <p>Adverse weather, such as rain, fog, and snow, remains a major challenge for autonomous vehicles (AVs), degrading sensor reliability and compromising safety. To address this problem, we propose a novel perception pipeline augmented by a powerful vision-language model (VLM) to strengthen detection robustness and contextual understanding across diverse weather scenarios. The pipeline incorporates QwenVL to provide automatic weather labeling, semantically guided data augmentation, and adaptive sensor prioritization through weather-aware reasoning. We evaluate the approach on the BDD100K dataset using YOLOv10-M and RF-DETR, two strong detectors under adverse weather in our baseline comparisons. With VLM integration, both models achieve 8–12% gains in mean Average Precision in rainy and foggy conditions while incurring minimal additional latency. These results indicate that VLM-augmented perception can improve decision reliability and model explainability in autonomous driving. The findings underscore the value of context-aware, interpretable, and computationally efficient perception frameworks for achieving reliable all-weather autonomy</p>
+          </div>
+        </div>
+      </details>
     </article>
     <article class="pub-card" aria-labelledby="pub-p10">
       <h3 class="pub-title" id="pub-p10"><a href="https://sidilu.org/paper/OTA_VTC'25_Camera.pdf" target="_blank" rel="noopener noreferrer">Incremental over-the-air update for software-defined vehicles with C-V2X</a></h3>
@@ -159,6 +170,17 @@ redirect_from:
         <a class="pub-resource" href="https://sidilu.org/paper/OTA_VTC'25_Camera.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
         <a class="pub-resource" href="https://events.vtsociety.org/vtc2025-spring/" target="_blank" rel="noopener noreferrer">Conference</a>
       </div>
+      <details class="pub-disclosure">
+        <summary class="pub-toggle">
+          <span class="pub-toggle-label"><span class="pub-more">Abstract</span><span class="pub-less">Hide abstract</span></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6.5 9.5 5.5 5.5 5.5-5.5"/></svg>
+        </summary>
+        <div class="pub-reveal">
+          <div class="pub-abstract">
+            <p>Software-defined vehicles (SDVs) rely on intricate software systems distributed across multiple electronic control units (ECUs), making errors inevitable and costly to address via conventional recalls. Software over-the-air (OTA) update offers a real-time, cost-efficient solution while enabling software customization. This paper presents a comprehensive OTA framework for SDVs, utilizing a robotic vehicle and an industry-grade roadside unit (RSU). The framework leverages Docker to create isolated environments and Docker Compose to manage rolling updates, minimizing disruptions and enabling rollbacks. We also propose RSU- and vehicle-side mechanisms for incremental update and evaluate the performance of Cellular Vehicle-to-Everything (C-V2X), including V2X and 5G, alongside Wi-Fi for OTA transmission. Our study of model weight (ResNet) and software package (YOLO, UFAST) updates shows that C-V2X achieves over 30× faster transmission than Wi-Fi. Using 5G within C-V2X further reduces transmission by up to 2339× compared to V2X, establishing it as a highly effective OTA solution. Incremental updates enhance efficiency by cutting delays by 2× versus full updates, with a 32KB chunk size yielding the highest success rate and shortest times across distances. Incremental update also reduces transmission by up to 5000× using C-V2X, enabling package downloads even while the SDV is in motion.</p>
+          </div>
+        </div>
+      </details>
     </article>
     <article class="pub-card" aria-labelledby="pub-p9">
       <h3 class="pub-title" id="pub-p9"><a href="https://sidilu.org/paper/sensys25-final878.pdf">Mitigating in-transit vision noise for enhanced vehicle safety</a></h3>
@@ -329,74 +351,7 @@ redirect_from:
 <br>
 {% include research-projects.html %}
 
-<span class='anchor' id='internships'></span>
-# <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">💻 Internships </span>
-  <div style="font-family: Arial, sans-serif; line-height: 1.6; margin: 12px;">
-        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 16px;">
-            <span>
-                2024.07 - 2024.08, 
-                <a href="https://www.thecarlab.org/" target="_blank" style="color: #35705D; text-decoration: underline;">The CAR Lab</a>, Newark, DE, USA
-            </span>
-            <span>Research Intern | The CAR Lab</span>
-        </div>
-        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 16px;">
-            <span>Mentor: <a href="https://www.weisongshi.org/" target="_blank" style="color: #35705D; text-decoration: underline;">Weisong Shi</a></span>
-        </div>
-        <div style="font-size: 14px;">
-            <em>My role</em>: Develop a software over-the-air (OTA) update framework for heterogeneous software-defined vehicles (SDVs), leveraging a robotic vehicle and an industry-grade roadside unit (RSU) for efficient deployment and management.
-        </div>
-    </div>
-<div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
-
-
-  <div style="font-family: Arial, sans-serif; line-height: 1.6; margin: 12px;">
-        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 16px;">
-            <span>
-                2022.06 - 2022.11, 
-              <a href="https://www.bayer.com.cn/en/" target="_blank" style="color: #35705D; text-decoration: underline;">Bayer Consumer Health</a>, SH, CN
-            </span>
-            <span>Algorithm Engineer Intern | Digital Transformation & IT Department</span>
-        </div>
-        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 16px">
-            <span>Manager: <a href="fisher.jia@bayer.com" target="_blank" style="color: #35705D; text-decoration: underline;">Fisher Jia</a></span>
-        </div>
-        <div style="font-size: 14px;">
-          <em>My role</em>:<br>
-        </div>
-          <div style="font-size: 14px; margin-left: 15px;">
-            <li>Analyze e-commerce market share, applying basic methods to study various Chinese e-commerce brands. Collect data through a crawler, perform data analysis, and discuss findings with the Department of Marketing.</li>
-            <li>Investigate the root causes of failures in an OCR technology designed for small ticket image recognition. Serve as the project manager to improve and test the system's design.</li>
-            <li>Support the company's training department by: i) Designing a survey system, including creating survey questionnaires, web pages, QR codes, and conducting final testing; ii) Using the Python pandas package to clean survey data collected by colleagues; iii) Providing technical support for live broadcasts, such as testing the live video environment in the initial stages and monitoring the live broadcast. Additionally, prepare a final technical report.</li>
-        </div>
-    </div>
-<div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
-
-
-  <div style="font-family: Arial, sans-serif; line-height: 1.6; margin: 12px;">
-        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 16px;">
-            <span>
-                2021.06 - 2021.08, 
-              <a href="https://www.iquanzhan.com/about.html" target="_blank" style="color: #35705D; text-decoration: underline;">Fullstack Intelligence Co., Ltd</a>, SH, CN
-            </span>     
-            <span>Algorithm Engineer | Smart City Infrastructure Solution </span>
-        </div>
-        <div style="margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; font-size: 16px">
-            <span>Manager: <a href="fahedxy@gmail.com" target="_blank" style="color: #35705D; text-decoration: underline;">Hao Chen</a></span><br>
-        </div>
-        <div style="font-size: 14px;">
-          <em>Goal</em>: The system enables real-time video collection and analysis of vehicles on the road, providing accurate and timely insights into traffic conditions.<br>
-          <em>My role</em>:<br>
-        </div>
-        <div style="font-size: 14px; margin-left: 15px;">
-          <li>Real-time video monitoring from buses and taxis facilitates traffic road inspections through the integration of accessed video data.</li>
-          <li>AI-powered vision systems detect road issues, generate problem reports, and automatically notify responsible units for resolution.</li>
-          <li>The PDCA closed-loop inspection framework enhances highway administration and ensures road safety and efficiency.</li>
-        </div>
-    </div>
-<div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
-
-
-
+{% include internships.html %}
 
 <br>
 <span class='anchor' id='services-activities'></span>

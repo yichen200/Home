@@ -1,0 +1,64 @@
+/* Internships only — compact academic experience cards. */
+#main .page__content .academic-internships {
+  --intern-green: #225843;
+  --intern-ink: #29332e;
+  --intern-muted: #48564e;
+  font-family: Arial, sans-serif;
+  width: 100%; min-width: 0;
+}
+#main .page__content .academic-internships *,
+#main .page__content .academic-internships *::before,
+#main .page__content .academic-internships *::after { box-sizing: border-box; }
+#main .page__content .academic-internships .internships-heading {
+  font-size: 28px; font-weight: 700; color: #263b34;
+  line-height: 1.35; margin: 1em 0 .65em;
+}
+#main .page__content .academic-internships .internships-list {
+  display: grid; gap: 10px; min-width: 0;
+}
+#main .page__content .academic-internships .internship-card {
+  min-width: 0; margin: 0; padding: 12px 15px;
+  background: #f7faf8; border: 1px solid #c5d1ca;
+  border-left: 3px solid #54836d; border-radius: 7px;
+  color: var(--intern-ink); overflow-wrap: anywhere;
+}
+#main .page__content .academic-internships .internship-header {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  justify-content: space-between; gap: 4px 16px; margin: 0 0 4px;
+}
+#main .page__content .academic-internships .internship-company {
+  flex: 1 1 190px; min-width: 0; margin: 0; padding: 0; border: 0;
+  color: var(--intern-green); font-size: 17px; line-height: 1.35; font-weight: 700;
+}
+#main .page__content .academic-internships .internship-company a { color: inherit; text-decoration: none; }
+#main .page__content .academic-internships .internship-period { font-size: 13px; line-height: 1.5; color: #5b6b62; }
+#main .page__content .academic-internships .internship-position {
+  font-size: 14px; line-height: 1.5; font-weight: 600; margin: 0 0 4px; color: var(--intern-ink);
+}
+#main .page__content .academic-internships .internship-department { font-weight: 400; color: var(--intern-muted); }
+#main .page__content .academic-internships .internship-department::before { content: " | "; color: #68736e; white-space: pre; }
+#main .page__content .academic-internships .internship-meta {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px;
+  color: var(--intern-muted); font-size: 13px; line-height: 1.5; margin: 0 0 9px;
+}
+#main .page__content .academic-internships .internship-meta > span + span { border-left: 1px solid #c5d1ca; padding-left: 12px; }
+#main .page__content .academic-internships a { color: #35705d; }
+#main .page__content .academic-internships a:hover { text-decoration: underline; }
+#main .page__content .academic-internships a:focus-visible { outline: 2px solid #35705d; outline-offset: 3px; }
+#main .page__content .academic-internships a::before { content: none !important; }
+#main .page__content .academic-internships .internship-description,
+#main .page__content .academic-internships .internship-goal,
+#main .page__content .academic-internships .internship-contributions li { font-size: 14px; line-height: 1.55; color: var(--intern-ink); }
+#main .page__content .academic-internships .internship-description { margin: 0; }
+#main .page__content .academic-internships .internship-goal { margin: 0 0 5px; }
+#main .page__content .academic-internships .internship-contributions { margin: 0; padding: 0 0 0 1.15em; }
+#main .page__content .academic-internships .internship-contributions li { margin: 0 0 4px; padding: 0; }
+#main .page__content .academic-internships .internship-contributions li:last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  #main .page__content .academic-internships .internship-card { padding: 11px 12px; }
+  #main .page__content .academic-internships .internship-company { flex-basis: 100%; }
+  #main .page__content .academic-internships .internship-meta { gap: 3px 9px; }
+  #main .page__content .academic-internships .internship-meta > span + span { padding-left: 9px; }
+  #main .page__content .academic-internships .internship-department { display: block; }
+  #main .page__content .academic-internships .internship-department::before { content: none; }
+}

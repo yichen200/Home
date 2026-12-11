@@ -1,0 +1,27 @@
+/* Home only: use the document scroll, never an independent sidebar scroll. */
+body #main > .sidebar.sticky.academic-smart-sidebar,
+body #main > .sidebar.sticky.academic-smart-sidebar .profile_box {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  scrollbar-width: auto;
+}
+@media (min-width: 1200px) {
+  @supports (display: grid) {
+    body #main > .sidebar.sticky.academic-smart-sidebar {
+      position: relative !important;
+      top: var(--smart-sidebar-offset, 0px) !important;
+      bottom: auto !important;
+      transform: none !important;
+      align-self: start;
+      transition: none !important;
+    }
+  }
+}
+@media (max-width: 1199px) {
+  body #main > .sidebar.sticky.academic-smart-sidebar {
+    position: static !important;
+    top: auto !important;
+    transform: none !important;
+  }
+}

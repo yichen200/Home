@@ -18,18 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # <span style="font-weight: 700; color: #263B34; font-size: 28px;">Short Bio</span>
 <p style="font-family: Arial, sans-serif;">
-    Hello! I am Yichen Luo, a Ph.D. student in Computer Science at 
-    <a href="https://www.wm.edu/" target="_blank" style="color: #35705D; text-decoration: underline;">William & Mary</a>, 
-    under the mentorship of 
-    <a href="https://sidilu.org/" target="_blank" style="color: #35705D; text-decoration: underline;">Dr. Sidi Lu</a>. 
-    I earned my B.E. degree from Shanghai Dianji University in 2023. I focus on designing innovative solutions 
-    for connected and intelligent vehicles, leveraging cutting-edge technologies to enhance performance and safety.
-</p>
-<p style="font-family: Arial, sans-serif; margin-bottom: 0.5em;">
-    <strong>Area:</strong> <strong>Edge computing, vehicle computing</strong> (especially at the intersection of machine learning and network systems, applying AI devices in real-world scenarios).
-</p>
-<p style="font-family: Arial, sans-serif;">
-    <strong>Topics:</strong> <strong>Software-defined vehicles</strong> (e.g., connected and autonomous vehicles), <strong>embedded and cyber-physical systems for autonomous platforms</strong> (e.g., Over-the-Air Updates, Vehicle-to-Everything communication, edge intelligence), <strong>safety-critical AI systems</strong> (e.g., Vision-Language Models, Mixture-of-Experts, reinforcement learning).
+    Hello! I am Yichen Luo, a Ph.D. student in Computer Science at <a href="https://www.wm.edu/" target="_blank" style="color: #35705D; text-decoration: underline;">William &amp; Mary</a>, under the mentorship of <a href="https://sidilu.org/" target="_blank" style="color: #35705D; text-decoration: underline;">Dr. Sidi Lu</a>. I earned my B.E. degree from Shanghai Dianji University in 2023. My research focuses on <strong>edge computing and vehicle computing</strong>, particularly at the intersection of machine learning and network systems, with the goal of deploying AI on devices in real-world scenarios to improve the performance and safety of connected and intelligent vehicles. My research interests include <strong>software-defined vehicles</strong> (e.g., connected and autonomous vehicles), <strong>embedded and cyber-physical systems for autonomous platforms</strong> (e.g., over-the-air updates, vehicle-to-everything communication, and edge intelligence), and <strong>safety-critical AI systems</strong> (e.g., vision-language models, mixture-of-experts, and reinforcement learning).
 </p>
 
 <div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
@@ -359,26 +348,7 @@ redirect_from:
 {% include internships.html %}
 
 <br>
-<span class='anchor' id='services-activities'></span>
-# <span style="font-weight: bold; color: #654f4fcb; font-size: 28px;">🛎️ Services and Activities</span>
-
-# <span style="font-size: 20px;">Community and Journal Reviewers</span>
-<ul style="font-family: Arial, sans-serif;">
-  <li>The 33rd International Conference on Computer Communications and Networks (ICCCN 2024)</li>
-  <li>IEEE Transactions on Intelligent Transportation Systems (T-ITS)</li>
-</ul>
-
-# <span style="font-size: 20px;">University Service</span>
-<ul style="font-family: Arial, sans-serif;">
-  <li>Graduate Chaperone to guide a team of 14 undergraduate female students to the Grace Hopper Celebration of Women in Computing (<a href="https://ghc.anitab.org/" target="_blank" style=" color: #35705D; text-decoration: none;">GHC</a>), Philadelphia, PA, USA, 2024.</li>
-</ul>
-
-# <span style="font-size: 20px;">Activities</span>
-<ul style="font-family: Arial, sans-serif;">
-  <li>TribeCTF – W&M’s first Capture-the-Flag (<a href="https://tribectf.cs.wm.edu/" target="_blank" style="color: #35705D; text-decoration: none;">CTF</a>), Williamsburg, VA, USA.</li>
-  <li>Capital Women in Computing (<a href="https://capwic.org/" target="_blank" style="color: #35705D; text-decoration: none;">CAPWIC</a>) conference, VA, USA, 2024.</li>
-</ul>
-<div><hr style="border: 0; border-top: 1px solid #dcdcdc; margin: 10px 0;"></div>
+{% include services-activities.html %}
 
 <br>
 <span class='anchor' id='honors-awards'></span>

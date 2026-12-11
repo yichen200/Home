@@ -1,0 +1,54 @@
+/* Compact academic service list. No cards, shadows or decorative icons. */
+#main .page__content .academic-services {
+  font-family: Arial, sans-serif;
+  color: #29332e;
+  min-width: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dfe5e1;
+}
+#main .page__content .academic-services .academic-services-heading {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #263b34;
+  margin: 0 0 12px;
+  padding: 0 0 8px;
+  border-bottom: 1px solid #e5e9e6;
+}
+#main .page__content .academic-services .academic-services-group {
+  margin: 0 0 12px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+#main .page__content .academic-services .academic-services-group:last-child { margin-bottom: 0; }
+#main .page__content .academic-services .academic-services-group h2 {
+  color: #225843;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 4px;
+  padding: 0;
+  border: 0;
+}
+#main .page__content .academic-services .academic-services-group ul {
+  list-style: disc outside;
+  margin: 0;
+  padding-left: 1.25em;
+}
+#main .page__content .academic-services .academic-services-group li {
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0 0 3px;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+#main .page__content .academic-services .academic-services-group li:last-child { margin-bottom: 0; }
+#main .page__content .academic-services li::marker { color: #54836d; }
+#main .page__content .academic-services a { color: #35705d; text-decoration: none; }
+#main .page__content .academic-services a:hover { text-decoration: underline; }
+#main .page__content .academic-services a:focus-visible { outline: 2px solid #35705d; outline-offset: 2px; }
+@media (max-width: 600px) {
+  #main .page__content .academic-services .academic-services-heading { font-size: 25px; }
+  #main .page__content .academic-services .academic-services-group li { font-size: 14px; }
+}

@@ -1,0 +1,66 @@
+/* Progressive academic interactions. No layout or content replacement. */
+#main .page__content .research-projects .research-card,
+#main .page__content .academic-internships .internship-card {
+  position: relative;
+  overflow: visible;
+  transition: transform 220ms cubic-bezier(.2,.75,.25,1), box-shadow 220ms ease, border-color 220ms ease;
+}
+#main .page__content .pub-list .pub-card {
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+#main .page__content .pub-list .pub-title a,
+#main .page__content .pub-list .pub-resource,
+#main .page__content .pub-list .pub-toggle,
+#main .sidebar .sidebar-news-photo { transition: color 180ms ease, box-shadow 180ms ease, background-color 180ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  #main .page__content .research-projects .research-card:hover,
+  #main .page__content .academic-internships .internship-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 21px rgba(31,42,39,.13), 0 2px 5px rgba(31,42,39,.05);
+    border-color: #aebfb5; border-left-color: #54836d; z-index: 5;
+  }
+  #main .page__content .pub-list .pub-card:hover {
+    background-color: #f7f9f7; border-bottom-color: #bbcfc3;
+  }
+  #main .page__content .pub-list .pub-title a:hover,
+  #main .page__content .pub-list .pub-resource:hover,
+  #main .page__content .pub-list .pub-toggle:hover { color: #173d32; text-decoration: underline; text-underline-offset: 3px; }
+  #main .sidebar .sidebar-news-photo:hover { box-shadow: 0 5px 14px rgba(31,42,39,.18); }
+}
+#main .page__content .research-projects .research-card:focus-within,
+#main .page__content .academic-internships .internship-card:focus-within { border-color: #aebfb5; border-left-color: #54836d; }
+#main .page__content .pub-list .pub-card:focus-within { border-bottom-color: #bbcfc3; }
+#main [data-academic-zoom] { cursor: zoom-in; }
+#main [data-academic-zoom]:focus-visible { outline: 2px solid #35705d; outline-offset: 3px; }
+/* A real image viewer. The old href remains usable without JavaScript. */
+#academic-image-viewer {
+  box-sizing: border-box; position: fixed; inset: 0; margin: auto;
+  width: min(92vw, 1100px); max-width: 92vw; max-height: 92vh; max-height: 92dvh;
+  padding: 14px; overflow: auto; border: 1px solid #c5d1ca; border-radius: 9px;
+  background: #f7faf8; color: #263b34; box-shadow: 0 18px 60px #0005;
+  font: 14px/1.5 "Avenir Next", "Segoe UI", Arial, sans-serif;
+}
+#academic-image-viewer:not([open]) { display: none; }
+#academic-image-viewer::backdrop { background: rgba(18,28,24,.79); }
+#academic-image-viewer .academic-viewer-toolbar { display: flex; align-items: center; gap: 12px; justify-content: space-between; margin: 0 0 10px; }
+#academic-image-viewer .academic-viewer-title { margin: 0; font-family: inherit; font-weight: 600; font-size: 15px; line-height: 1.4; overflow-wrap: anywhere; }
+#academic-image-viewer .academic-viewer-close { flex: 0 0 44px; width: 44px; height: 44px; display: grid; place-items: center; background: transparent; border: 0; color: #263b34; cursor: pointer; border-radius: 6px; font: 26px/1 Arial,sans-serif; }
+#academic-image-viewer .academic-viewer-close:hover { background: #e5eee8; }
+#academic-image-viewer .academic-viewer-image { display: block; max-width: 100%; max-height: 70vh; max-height: 70dvh; width: auto; height: auto; object-fit: contain; margin: 0 auto; border: 0; }
+#academic-image-viewer .academic-viewer-original { display: inline-block; margin-top: 9px; color: #225843; text-decoration: underline; }
+#academic-image-viewer :focus-visible, #academic-back-top:focus-visible { outline: 2px solid #54836d; outline-offset: 3px; }
+#academic-back-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 15; width: 42px; height: 42px; padding: 0; display: grid; place-items: center; color: #fff; background: #263b34; border: 1px solid #54836d; border-radius: 50%; box-shadow: 0 4px 13px #1f2a2726; cursor: pointer; transition: background-color 180ms ease, transform 180ms ease; }
+#academic-back-top[hidden] { display: none !important; }
+#academic-back-top:hover { background: #35705d; }
+@media (hover: hover) and (pointer: fine) { #academic-back-top:hover { transform: translateY(-2px); } }
+@media (pointer: coarse) { #academic-back-top { width: 44px; height: 44px; } }
+@media (prefers-reduced-motion: reduce) {
+  #main .page__content .research-projects .research-card,
+  #main .page__content .academic-internships .internship-card,
+  #main .page__content .pub-list .pub-card,
+  #main .page__content .pub-list .pub-title a,
+  #main .page__content .pub-list .pub-resource,
+  #main .page__content .pub-list .pub-toggle,
+  #main .sidebar .sidebar-news-photo,
+  #academic-back-top { transition: none !important; transform: none !important; }
+}
